@@ -1,6 +1,6 @@
 # data_archive/20261128 — 2026-11-28 实验数据（在家分析用）
 
-生成于 2026-11-28 21:40:22（`sync_archive_20261128.py`，可重复运行）。
+生成于 2026-11-28 22:16:15（`sync_archive_20261128.py`，可重复运行）。
 
 先读 `WALK_LOG_20261128.md`（每一轮几点到几点、条件、要排除的时段）和 `../../20261128_今天做了什么.md`（做法和结论）。
 
@@ -12,7 +12,7 @@
 
 | 文件 | 大小 [B] | sha256 |
 |---|---:|---|
-| `WALK_LOG_20261128.md` | 15246 | `3cd5bf20587fc5f73bff2878f28dc36cbc70162781eebdff6510f58949d21776` |
+| `WALK_LOG_20261128.md` | 15745 | `fc0f0c3ad9fbaf185dfb7d67a0cfe523023fa0322b364024e9f4648bd62ecc78` |
 | `dash_snapshots_gz/dashSnapshot_2026-11-28_17-22-54.json.gz` | 563300 | `2e7de48d8f79ccb146c1d66e8857ee64ad34559960665173b1f09848e715a24e` |
 | `dash_snapshots_gz/dashSnapshot_2026-11-28_17-23-20.json.gz` | 736706 | `8ee5377eea31888ede388ccd260c868a1525196afc43ed72e5ed2960b0a0cb97` |
 | `dash_snapshots_gz/dashSnapshot_2026-11-28_18-02-20.json.gz` | 1704591 | `70774a33fa7d427f02cc5942d814a267f711b52c6f42fa17d4dfda9405f0186b` |
