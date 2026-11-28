@@ -101,10 +101,13 @@ class RtConfig:
     # 阈值是 20260930 用 4 份零人(含空调/灯)+4 份走动数据扫出来的：90Hz 是零人组
     # 降到 0% 误触发的分界点。只有 1 人/1 天/1 套设备，换场景需重新验证。
     # use_ridge=False（--legacy-judge）退回旧的 Energy+CFAR。
+    # 20261128：改成 4 dB / 50 Hz / ±150 Hz（+ 下面 ridge_acc_hold 4→15），用当天 R6+R7 调的：提前量对 ping
+    # 中位 0.32 → 1.00 s、0 漏检；当天 13 分钟静坐段误报和旧值一样（0.3 次/分）。但当天没测零人+空调，
+    # 而上面 90 Hz 正是零人+空调组的 0 误触发分界 → 换回旧值见 rt_main.py 的 --ridge-* 参数。
     use_ridge: bool = True
-    ridge_thresh_db: float = 6.0
-    ridge_thresh_hz: float = 90.0
-    ridge_search_hz: float = 100.0   # 往两侧最多扩到这里
+    ridge_thresh_db: float = 4.0
+    ridge_thresh_hz: float = 50.0
+    ridge_search_hz: float = 150.0   # 往两侧最多扩到这里
 
     # ---- 宽带能量检测（旧主判据，2026-08-15 用真值标注重标；现仅 --legacy-judge 用）----
     # ⚠️ 为什么主判据不是 CFAR：真机实测「有人 vs 无人」的非DC平均功率差 34.3dB，
@@ -205,7 +208,7 @@ class RtConfig:
     ridge_acc_cap: float = 100.0
     ridge_acc_enter: float = 200.0
     ridge_acc_exit: float = 20.0
-    ridge_acc_hold: int = 4
+    ridge_acc_hold: int = 15            # 20261128：4 → 15（≈0.3 s），一次穿越基本只报一段，不来回跳
     # ---- 功率监控 ----
     power_decim: int = 10            # 算 Rx 功率时的抽取倍数（省算力）
     power_ema_alpha: float = 0.05

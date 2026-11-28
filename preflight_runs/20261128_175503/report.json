@@ -1,0 +1,70 @@
+{
+ "stamp": "20261128_175503",
+ "gain": 0.0,
+ "sec": 10.0,
+ "overall": "✅",
+ "clipping": {
+  "verdict": "✅",
+  "rows": [
+   {
+    "ch": 0,
+    "max": 5416,
+    "pct": 16.5283203125,
+    "peak_dbfs": -15.6354255856526,
+    "headroom_db": 15.6354255856526,
+    "n90": 0,
+    "n_fullscale": 0
+   },
+   {
+    "ch": 1,
+    "max": 160,
+    "pct": 0.48828125,
+    "peak_dbfs": -46.22659904607587,
+    "headroom_db": 46.22659904607587,
+    "n90": 0,
+    "n_fullscale": 0
+   }
+  ],
+  "advice": "",
+  "ch1_note": "ch1 峰值不到 0.5% 满量程，接近量化底，相关会被噪声主导"
+ },
+ "ntg": {
+  "verdict": "✅",
+  "values": {
+   "tx_up": 4.9,
+   "tx_down": 5.0,
+   "rx_up": -50.0,
+   "rx_down": -51.6,
+   "cnr_up": 31.5,
+   "cnr_down": 30.5,
+   "mod_up": "64QAM",
+   "mod_down": "64QAM",
+   "query_ms": 25
+  },
+  "msg": ""
+ },
+ "tdd": {
+  "verdict": "✅",
+  "values": {
+   "lock_frac": 1.0,
+   "contrast": 0.9996712493445006,
+   "duty": 0.705,
+   "phase_us": 404.0,
+   "win_us": 685.0,
+   "on_us": 710.0,
+   "n_runs": 1,
+   "on_dbfs": -27.770898493218382,
+   "off_dbfs": -65.73312130672906,
+   "on_off_db": 37.96222281351068,
+   "margin_start_us": 14.0,
+   "margin_end_us": 11.0,
+   "drift_us_per_s": 3.8,
+   "ch1_on_off_db": 7.647755607222471,
+   "frames_gone_frac": 0.0
+  },
+  "notes": []
+ },
+ "noise_floor_per_bin": 0.0022760634310543537,
+ "uhd": "overflow=0 late=0 timeout=0 other=0",
+ "dropped": 0
+}

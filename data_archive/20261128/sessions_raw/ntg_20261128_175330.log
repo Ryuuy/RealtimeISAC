@@ -1,0 +1,1730 @@
+打点：在这个终端按回车（可先输入标签再回车），时间会写进下一行的 marker 列
+记录中 -> /home/usrpb210/sdr_workspace/RealtimeISAC/isac_logs/ntg_20261128_175330.csv
+  Master 192.168.1.101（15ms 首次响应），间隔 0.1s（10Hz）
+  Ctrl+C 随时停，每行写完立刻 flush，已写的数据不会丢
+
+[    1.0s] n=11 err=0  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[    2.0s] n=21 err=0  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  9ms
+[    3.0s] n=31 err=0  SlaveTx=   5.0 dBm  MasterRx= -49.9 dBm  CNR= 32.0 dB  64QAM  17ms
+[    4.1s] n=42 err=0  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[    5.1s] n=52 err=0  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[    6.1s] n=62 err=0  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  9ms
+[    7.1s] n=72 err=0  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  30ms
+[    8.2s] n=83 err=0  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  10ms
+[    9.2s] n=93 err=0  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[   10.2s] n=103 err=0  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[   11.2s] n=113 err=0  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  10ms
+[   12.2s] n=123 err=0  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[   13.2s] n=133 err=0  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  10ms
+[   14.2s] n=143 err=0  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  10ms
+[   15.2s] n=153 err=0  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  10ms
+[   16.2s] n=163 err=0  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[   17.2s] n=173 err=0  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 29.0 dB  64QAM  10ms
+[   18.2s] n=183 err=0  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 29.5 dB  64QAM  10ms
+[   19.2s] n=193 err=0  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  9ms
+[   20.2s] n=203 err=0  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  9ms
+[   21.2s] n=213 err=0  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  10ms
+[   22.2s] n=223 err=0  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 27.0 dB  64QAM  12ms
+[   23.3s] n=234 err=7  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  10ms
+[   24.3s] n=244 err=17  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  10ms
+[   25.3s] n=254 err=27  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[   26.3s] n=264 err=37  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[   27.3s] n=274 err=47  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[   28.3s] n=284 err=57  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[   29.3s] n=294 err=67  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[   30.3s] n=304 err=77  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[   31.3s] n=314 err=87  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[   32.3s] n=324 err=97  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[   33.3s] n=334 err=100  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 16.5 dB  64QAM  10ms
+[   34.3s] n=344 err=100  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 17.0 dB  64QAM  10ms
+[   35.3s] n=354 err=100  SlaveTx=   4.9 dBm  MasterRx= -59.5 dBm  CNR= 14.5 dB  64QAM  10ms
+[   36.3s] n=364 err=100  SlaveTx=   4.9 dBm  MasterRx= -57.1 dBm  CNR= 20.5 dB  64QAM  10ms
+[   37.3s] n=374 err=100  SlaveTx=   4.9 dBm  MasterRx= -51.8 dBm  CNR= 23.5 dB  64QAM  10ms
+[   38.4s] n=385 err=105  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[   39.4s] n=395 err=115  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[   40.4s] n=405 err=125  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[   41.4s] n=415 err=135  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  8ms
+[   42.4s] n=425 err=145  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  8ms
+[   43.5s] n=435 err=155  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[   44.5s] n=445 err=165  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[   45.5s] n=455 err=175  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[   46.5s] n=465 err=185  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[   47.5s] n=475 err=195  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[   48.5s] n=485 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 16.5 dB  64QAM  11ms
+[   49.5s] n=495 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.7 dBm  CNR= 17.0 dB  64QAM  10ms
+[   50.5s] n=505 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 17.5 dB  64QAM  11ms
+[   51.5s] n=515 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 18.5 dB  64QAM  10ms
+[   52.5s] n=525 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 20.0 dB  64QAM  11ms
+[   53.5s] n=535 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 21.5 dB  64QAM  10ms
+[   54.5s] n=545 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 23.0 dB  64QAM  10ms
+[   55.5s] n=555 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.7 dBm  CNR= 23.5 dB  64QAM  10ms
+[   56.5s] n=565 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 25.5 dB  64QAM  10ms
+[   57.5s] n=575 err=199  SlaveTx=   5.0 dBm  MasterRx= -50.2 dBm  CNR= 27.0 dB  64QAM  9ms
+[   58.5s] n=585 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 28.0 dB  64QAM  9ms
+[   59.5s] n=595 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 29.0 dB  64QAM  9ms
+[   60.5s] n=605 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 29.5 dB  64QAM  9ms
+[   61.5s] n=615 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 29.5 dB  64QAM  9ms
+[   62.5s] n=625 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 30.0 dB  64QAM  9ms
+[   63.5s] n=635 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  9ms
+[   64.5s] n=645 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[   65.5s] n=655 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  9ms
+[   66.5s] n=665 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 30.5 dB  64QAM  9ms
+[   67.5s] n=675 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[   68.5s] n=685 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  9ms
+[   69.5s] n=695 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  10ms
+[   70.5s] n=705 err=199  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.5 dB  64QAM  9ms
+[   71.5s] n=715 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[   72.5s] n=725 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  9ms
+[   73.5s] n=735 err=199  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  10ms
+[   74.5s] n=745 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.5 dB  64QAM  10ms
+[   75.5s] n=755 err=199  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[   76.5s] n=765 err=199  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  9ms
+[   77.5s] n=775 err=199  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[   78.5s] n=785 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[   79.5s] n=795 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  10ms
+[   80.5s] n=805 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.7 dBm  CNR= 30.5 dB  64QAM  9ms
+[   81.5s] n=815 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  10ms
+[   82.5s] n=825 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  9ms
+[   83.5s] n=835 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  10ms
+[   84.5s] n=845 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  11ms
+[   85.6s] n=856 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.5 dB  64QAM  10ms
+[   86.6s] n=866 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[   87.6s] n=876 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[   88.6s] n=886 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[   89.6s] n=896 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  9ms
+[   90.6s] n=906 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[   91.6s] n=916 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  9ms
+[   92.6s] n=926 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  10ms
+[   93.6s] n=936 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[   94.6s] n=946 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[   95.6s] n=956 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[   96.6s] n=966 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[   97.6s] n=976 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[   98.6s] n=986 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[   99.6s] n=996 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  100.6s] n=1006 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  10ms
+[  101.6s] n=1016 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  10ms
+[  102.6s] n=1026 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  9ms
+[  103.6s] n=1036 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  104.6s] n=1046 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  105.6s] n=1056 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  106.6s] n=1066 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  10ms
+[  107.6s] n=1076 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.5 dB  64QAM  10ms
+[  108.6s] n=1086 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  109.6s] n=1096 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  110.6s] n=1106 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  111.6s] n=1116 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  17ms
+[  112.6s] n=1126 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  17ms
+[  113.7s] n=1137 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  114.7s] n=1147 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  10ms
+[  115.7s] n=1157 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  10ms
+[  116.7s] n=1167 err=199  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  9ms
+[  117.7s] n=1177 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  118.7s] n=1187 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  119.7s] n=1197 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[  120.7s] n=1207 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  121.7s] n=1217 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  122.7s] n=1227 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  123.7s] n=1237 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  124.7s] n=1247 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  125.7s] n=1257 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  126.7s] n=1267 err=199  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  127.7s] n=1277 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.3 dBm  CNR= 31.0 dB  64QAM  10ms
+[  128.7s] n=1287 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  9ms
+[  129.7s] n=1297 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  130.7s] n=1307 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  131.7s] n=1317 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  132.8s] n=1327 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  10ms
+[  133.8s] n=1337 err=199  SlaveTx=   5.0 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  9ms
+[  134.8s] n=1347 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  135.8s] n=1357 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  136.8s] n=1367 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  137.8s] n=1377 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.5 dB  64QAM  9ms
+[  138.8s] n=1387 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  139.8s] n=1397 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  140.8s] n=1407 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  141.8s] n=1417 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[  142.8s] n=1427 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  11ms
+[  143.9s] n=1438 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  144.9s] n=1448 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  145.9s] n=1458 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  146.9s] n=1468 err=199  SlaveTx=   5.0 dBm  MasterRx= -49.8 dBm  CNR= 31.5 dB  64QAM  9ms
+[  147.9s] n=1478 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  10ms
+[  148.9s] n=1488 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  9ms
+[  149.9s] n=1498 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  150.9s] n=1508 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  151.9s] n=1518 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  10ms
+[  152.9s] n=1528 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  16ms
+[  154.0s] n=1539 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  155.0s] n=1549 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  10ms
+[  156.0s] n=1559 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  157.0s] n=1569 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  9ms
+[  158.0s] n=1579 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  159.0s] n=1589 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.5 dB  64QAM  9ms
+[  160.0s] n=1599 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  9ms
+[  161.0s] n=1609 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.3 dBm  CNR= 31.0 dB  64QAM  10ms
+[  162.0s] n=1619 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  9ms
+[  163.0s] n=1629 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  164.0s] n=1639 err=199  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  10ms
+[  165.0s] n=1649 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  10ms
+[  166.0s] n=1659 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  167.0s] n=1669 err=199  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  9ms
+[  168.0s] n=1679 err=199  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[  169.0s] n=1689 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  170.0s] n=1699 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  171.0s] n=1709 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  172.0s] n=1719 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  10ms
+[  173.0s] n=1729 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  174.0s] n=1739 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  175.0s] n=1749 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  176.0s] n=1759 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  9ms
+[  177.0s] n=1769 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  178.0s] n=1779 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  9ms
+[  179.0s] n=1789 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  180.0s] n=1799 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  10ms
+[  181.0s] n=1809 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  10ms
+[  182.0s] n=1819 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.5 dB  64QAM  10ms
+[  183.0s] n=1829 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  184.0s] n=1839 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  10ms
+[  185.0s] n=1849 err=199  SlaveTx=   5.0 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  186.0s] n=1859 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  187.0s] n=1869 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  188.0s] n=1879 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  9ms
+[  189.0s] n=1889 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  12ms
+[  190.1s] n=1900 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  191.1s] n=1910 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  192.1s] n=1920 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  193.1s] n=1930 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  194.1s] n=1940 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  195.1s] n=1950 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  196.1s] n=1960 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  10ms
+[  197.1s] n=1970 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  198.1s] n=1980 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  199.1s] n=1990 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  200.1s] n=2000 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[  201.1s] n=2010 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  10ms
+[  202.1s] n=2020 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  13ms
+[  203.2s] n=2031 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  11ms
+[  204.3s] n=2042 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  205.3s] n=2052 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  9ms
+[  206.3s] n=2062 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.3 dBm  CNR= 31.0 dB  64QAM  9ms
+[  207.3s] n=2072 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[  208.3s] n=2082 err=199  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  209.3s] n=2092 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  210.3s] n=2102 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  10ms
+[  211.3s] n=2112 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  212.3s] n=2122 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  213.3s] n=2132 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  214.3s] n=2142 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  215.3s] n=2152 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  216.3s] n=2162 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  9ms
+[  217.3s] n=2172 err=199  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  218.3s] n=2182 err=199  SlaveTx=   5.0 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  219.3s] n=2192 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  11ms
+[  220.3s] n=2202 err=199  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  221.4s] n=2212 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  9ms
+[  222.4s] n=2222 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.5 dB  64QAM  10ms
+[  223.4s] n=2232 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  17ms
+[  224.5s] n=2243 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  225.5s] n=2253 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  226.5s] n=2263 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  227.5s] n=2273 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[  228.5s] n=2283 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  10ms
+[  229.5s] n=2293 err=199  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  10ms
+[  230.5s] n=2303 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  10ms
+[  231.5s] n=2313 err=199  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 30.5 dB  64QAM  14ms
+[  232.6s] n=2324 err=199  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 24.5 dB  64QAM  10ms
+[  233.6s] n=2334 err=199  SlaveTx=   4.8 dBm  MasterRx= -58.4 dBm  CNR= 19.0 dB  64QAM  10ms
+[  234.7s] n=2345 err=203  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  8ms
+[  235.7s] n=2355 err=213  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[  236.7s] n=2365 err=223  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[  237.7s] n=2375 err=233  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[  238.7s] n=2385 err=243  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[  239.7s] n=2395 err=253  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[  240.7s] n=2405 err=263  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[  241.7s] n=2415 err=273  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  10ms
+[  242.7s] n=2425 err=283  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  10ms
+[  243.7s] n=2435 err=293  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[  244.7s] n=2445 err=298  SlaveTx=   5.0 dBm  MasterRx= -50.0 dBm  CNR= 16.5 dB  64QAM  11ms
+[  245.7s] n=2455 err=298  SlaveTx=   5.0 dBm  MasterRx= -49.7 dBm  CNR= 16.5 dB  64QAM  11ms
+[  246.7s] n=2465 err=298  SlaveTx=   5.0 dBm  MasterRx= -49.9 dBm  CNR= 17.5 dB  64QAM  10ms
+[  247.7s] n=2475 err=298  SlaveTx=   5.0 dBm  MasterRx= -49.7 dBm  CNR= 18.5 dB  64QAM  10ms
+[  248.7s] n=2485 err=298  SlaveTx=   5.0 dBm  MasterRx= -49.8 dBm  CNR= 19.5 dB  64QAM  10ms
+[  249.7s] n=2495 err=298  SlaveTx=   5.0 dBm  MasterRx= -49.9 dBm  CNR= 21.0 dB  64QAM  11ms
+[  250.7s] n=2505 err=298  SlaveTx=   5.0 dBm  MasterRx= -49.7 dBm  CNR= 22.5 dB  64QAM  10ms
+[  251.7s] n=2515 err=298  SlaveTx=   5.0 dBm  MasterRx= -49.9 dBm  CNR= 24.0 dB  64QAM  11ms
+[  252.7s] n=2525 err=298  SlaveTx=   5.0 dBm  MasterRx= -50.1 dBm  CNR= 25.0 dB  64QAM  9ms
+[  253.7s] n=2535 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 26.5 dB  64QAM  9ms
+[  254.7s] n=2545 err=298  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 28.0 dB  64QAM  10ms
+[  255.7s] n=2555 err=298  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 29.0 dB  64QAM  10ms
+[  256.7s] n=2565 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 29.5 dB  64QAM  10ms
+[  257.7s] n=2575 err=298  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  9ms
+[  258.7s] n=2585 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  10ms
+[  259.7s] n=2595 err=298  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  260.7s] n=2605 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  11ms
+[  261.8s] n=2616 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  10ms
+[  262.8s] n=2626 err=298  SlaveTx=   5.0 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  263.8s] n=2636 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  9ms
+[  264.8s] n=2646 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  265.8s] n=2656 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  266.8s] n=2666 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  267.8s] n=2676 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  9ms
+[  268.8s] n=2686 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  269.8s] n=2696 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  9ms
+[  270.8s] n=2706 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  9ms
+[  271.8s] n=2716 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  9ms
+[  272.8s] n=2726 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  273.8s] n=2736 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  9ms
+[  274.8s] n=2746 err=298  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  9ms
+[  275.8s] n=2756 err=298  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  276.8s] n=2766 err=298  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  277.8s] n=2776 err=298  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  18ms
+[  278.9s] n=2787 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  9ms
+[  279.9s] n=2797 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  9ms
+[  280.9s] n=2807 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  281.9s] n=2817 err=298  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  18ms
+[  283.0s] n=2828 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  10ms
+[  284.0s] n=2838 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  285.0s] n=2848 err=298  SlaveTx=   5.0 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  10ms
+[  286.0s] n=2858 err=298  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  10ms
+[  287.0s] n=2868 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  288.0s] n=2878 err=298  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  289.0s] n=2888 err=298  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  290.0s] n=2898 err=298  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  291.0s] n=2908 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  292.0s] n=2918 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  9ms
+[  293.0s] n=2928 err=298  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  294.0s] n=2938 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  295.0s] n=2948 err=298  SlaveTx=   5.0 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  9ms
+[  296.0s] n=2958 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  9ms
+[  297.0s] n=2968 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  298.0s] n=2978 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.3 dBm  CNR= 31.0 dB  64QAM  9ms
+[  299.0s] n=2988 err=298  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[  300.0s] n=2998 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  301.0s] n=3008 err=298  SlaveTx=   5.0 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  302.0s] n=3018 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  10ms
+[  303.0s] n=3028 err=298  SlaveTx=   5.0 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  10ms
+[  304.0s] n=3038 err=298  SlaveTx=   5.0 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[  305.0s] n=3048 err=298  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[  306.0s] n=3058 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  307.0s] n=3068 err=298  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  10ms
+[  308.0s] n=3078 err=298  SlaveTx=   5.0 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  12ms
+[  309.1s] n=3089 err=298  SlaveTx=   5.0 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  310.1s] n=3099 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  13ms
+[  311.2s] n=3110 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.3 dBm  CNR= 31.5 dB  64QAM  9ms
+[  312.2s] n=3120 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  9ms
+[  313.2s] n=3130 err=298  SlaveTx=   5.0 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  9ms
+[  314.2s] n=3140 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.3 dBm  CNR= 31.0 dB  64QAM  9ms
+[  315.2s] n=3150 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.5 dB  64QAM  9ms
+[  316.2s] n=3160 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  13ms
+[  317.3s] n=3171 err=298  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[  318.3s] n=3181 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  10ms
+[  319.3s] n=3191 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  320.3s] n=3201 err=298  SlaveTx=   5.0 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  10ms
+[  321.4s] n=3211 err=298  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  9ms
+[  322.4s] n=3221 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  323.4s] n=3231 err=298  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  324.4s] n=3241 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  325.4s] n=3251 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  10ms
+[  326.4s] n=3261 err=298  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  10ms
+[  327.4s] n=3271 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  9ms
+[  328.4s] n=3281 err=298  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 30.5 dB  64QAM  11ms
+[  329.5s] n=3292 err=298  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  330.5s] n=3302 err=298  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  9ms
+[  331.5s] n=3312 err=298  SlaveTx=   4.8 dBm  MasterRx= -57.2 dBm  CNR= 19.5 dB  64QAM  9ms
+[  332.5s] n=3322 err=298  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  9ms
+[  333.5s] n=3332 err=298  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[  334.5s] n=3342 err=298  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  335.5s] n=3352 err=298  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.5 dB  64QAM  9ms
+[  336.5s] n=3362 err=298  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  337.5s] n=3372 err=298  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  10ms
+[  338.5s] n=3382 err=298  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  339.5s] n=3392 err=298  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  340.5s] n=3402 err=298  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  341.5s] n=3412 err=298  SlaveTx=   4.7 dBm  MasterRx= -49.8 dBm  CNR= 30.5 dB  64QAM  10ms
+[  342.5s] n=3422 err=298  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  343.5s] n=3432 err=298  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  344.5s] n=3442 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  9ms
+[  345.5s] n=3452 err=298  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  346.5s] n=3462 err=298  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  347.5s] n=3472 err=298  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  9ms
+[  348.5s] n=3482 err=298  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[  349.5s] n=3492 err=298  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  19ms
+[  350.6s] n=3503 err=298  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  10ms
+[  351.6s] n=3513 err=298  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  352.6s] n=3523 err=298  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  10ms
+[  353.6s] n=3533 err=298  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.5 dB  64QAM  9ms
+[  354.6s] n=3543 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  355.6s] n=3553 err=298  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  356.6s] n=3563 err=298  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  357.6s] n=3573 err=298  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  358.6s] n=3583 err=298  SlaveTx=   4.7 dBm  MasterRx= -50.3 dBm  CNR= 31.5 dB  64QAM  10ms
+[  359.6s] n=3593 err=298  SlaveTx=   4.9 dBm  MasterRx= -49.7 dBm  CNR= 31.0 dB  64QAM  9ms
+[  360.6s] n=3603 err=298  SlaveTx=   4.8 dBm  MasterRx= -50.5 dBm  CNR= 23.5 dB  64QAM  10ms
+[  361.6s] n=3613 err=305  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[  362.6s] n=3623 err=315  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[  363.6s] n=3633 err=325  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[  364.6s] n=3643 err=335  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[  365.6s] n=3653 err=345  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[  366.6s] n=3663 err=355  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[  367.6s] n=3673 err=365  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[  368.6s] n=3683 err=375  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  10ms
+[  369.6s] n=3693 err=385  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  10ms
+[  370.7s] n=3704 err=396  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  8ms
+[  371.7s] n=3714 err=397  SlaveTx=   4.8 dBm  MasterRx= -49.7 dBm  CNR= 16.0 dB  64QAM  10ms
+[  372.7s] n=3724 err=397  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 17.0 dB  64QAM  11ms
+[  373.7s] n=3734 err=397  SlaveTx=   4.8 dBm  MasterRx= -49.7 dBm  CNR= 18.0 dB  64QAM  10ms
+[  374.7s] n=3744 err=397  SlaveTx=   4.8 dBm  MasterRx= -49.7 dBm  CNR= 18.5 dB  64QAM  10ms
+[  375.7s] n=3754 err=397  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 20.0 dB  64QAM  10ms
+[  376.7s] n=3764 err=397  SlaveTx=   4.8 dBm  MasterRx= -49.7 dBm  CNR= 21.0 dB  64QAM  10ms
+[  377.7s] n=3774 err=397  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 22.5 dB  64QAM  9ms
+[  378.7s] n=3784 err=397  SlaveTx=   4.9 dBm  MasterRx= -50.3 dBm  CNR= 24.0 dB  64QAM  9ms
+[  379.7s] n=3794 err=397  SlaveTx=   5.0 dBm  MasterRx= -50.0 dBm  CNR= 26.0 dB  64QAM  9ms
+[  380.7s] n=3804 err=397  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 27.0 dB  64QAM  9ms
+[  381.7s] n=3814 err=397  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 28.5 dB  64QAM  9ms
+[  382.7s] n=3824 err=397  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 29.0 dB  64QAM  9ms
+[  383.7s] n=3834 err=397  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 29.5 dB  64QAM  9ms
+[  384.7s] n=3844 err=397  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 29.5 dB  64QAM  9ms
+[  385.7s] n=3854 err=397  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  9ms
+[  386.7s] n=3864 err=397  SlaveTx=   5.0 dBm  MasterRx= -50.3 dBm  CNR= 30.5 dB  64QAM  9ms
+[  387.7s] n=3874 err=397  SlaveTx=   5.0 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[  388.7s] n=3884 err=397  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[  389.7s] n=3894 err=397  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  390.7s] n=3904 err=397  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  391.7s] n=3914 err=397  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 29.0 dB  64QAM  10ms
+[  392.7s] n=3924 err=397  SlaveTx=   5.0 dBm  MasterRx= -63.1 dBm  CNR= 18.0 dB  64QAM  10ms
+[  393.7s] n=3934 err=397  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  9ms
+[  394.7s] n=3944 err=397  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  395.7s] n=3954 err=397  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  396.7s] n=3964 err=397  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  397.7s] n=3974 err=397  SlaveTx=   4.7 dBm  MasterRx= -50.3 dBm  CNR= 31.0 dB  64QAM  12ms
+[  398.8s] n=3985 err=397  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  10ms
+[  399.9s] n=3996 err=397  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  9ms
+[  400.9s] n=4006 err=397  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  401.9s] n=4016 err=397  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  9ms
+[  402.9s] n=4026 err=397  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  403.9s] n=4036 err=397  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  404.9s] n=4046 err=397  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  405.9s] n=4056 err=397  SlaveTx=   4.7 dBm  MasterRx= -49.8 dBm  CNR= 30.5 dB  64QAM  9ms
+[  406.9s] n=4066 err=397  SlaveTx=   4.6 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  407.9s] n=4076 err=397  SlaveTx=   4.6 dBm  MasterRx= -49.7 dBm  CNR= 31.0 dB  64QAM  9ms
+[  408.9s] n=4086 err=397  SlaveTx=   4.7 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[  409.9s] n=4096 err=397  SlaveTx=   4.7 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  9ms
+[  410.9s] n=4106 err=397  SlaveTx=   4.6 dBm  MasterRx= -49.8 dBm  CNR= 30.5 dB  64QAM  10ms
+[  411.9s] n=4116 err=397  SlaveTx=   4.6 dBm  MasterRx= -50.4 dBm  CNR= 31.0 dB  64QAM  9ms
+[  412.9s] n=4126 err=397  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  9ms
+[  413.9s] n=4136 err=397  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  10ms
+[  414.9s] n=4146 err=397  SlaveTx=   4.7 dBm  MasterRx= -49.8 dBm  CNR= 30.5 dB  64QAM  9ms
+[  415.9s] n=4156 err=397  SlaveTx=   4.7 dBm  MasterRx= -50.2 dBm  CNR= 31.5 dB  64QAM  10ms
+[  416.9s] n=4166 err=397  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  417.9s] n=4176 err=397  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  9ms
+[  418.9s] n=4186 err=397  SlaveTx=   4.8 dBm  MasterRx= -50.3 dBm  CNR= 30.0 dB  64QAM  9ms
+[  419.9s] n=4196 err=397  SlaveTx=   4.8 dBm  MasterRx= -56.0 dBm  CNR= 20.0 dB  64QAM  9ms
+[  420.9s] n=4206 err=406  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[  421.9s] n=4216 err=416  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[  422.9s] n=4226 err=426  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[  423.9s] n=4236 err=436  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[  424.9s] n=4246 err=446  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[  425.9s] n=4256 err=456  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[  426.9s] n=4266 err=466  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[  427.9s] n=4276 err=476  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[  428.9s] n=4286 err=486  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[  429.9s] n=4296 err=496  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  8ms
+[  430.9s] n=4306 err=497  SlaveTx=   4.8 dBm  MasterRx= -49.7 dBm  CNR= 16.0 dB  64QAM  10ms
+[  431.9s] n=4316 err=497  SlaveTx=   4.8 dBm  MasterRx= -49.7 dBm  CNR= 17.5 dB  64QAM  10ms
+[  432.9s] n=4326 err=497  SlaveTx=   4.8 dBm  MasterRx= -49.6 dBm  CNR= 17.0 dB  64QAM  10ms
+[  433.9s] n=4336 err=497  SlaveTx=   4.8 dBm  MasterRx= -49.5 dBm  CNR= 18.0 dB  64QAM  11ms
+[  434.9s] n=4346 err=497  SlaveTx=   4.8 dBm  MasterRx= -49.6 dBm  CNR= 19.5 dB  64QAM  10ms
+[  435.9s] n=4356 err=497  SlaveTx=   4.8 dBm  MasterRx= -49.6 dBm  CNR= 20.5 dB  64QAM  10ms
+[  436.9s] n=4366 err=497  SlaveTx=   4.8 dBm  MasterRx= -49.7 dBm  CNR= 21.5 dB  64QAM  10ms
+[  437.9s] n=4376 err=497  SlaveTx=   4.8 dBm  MasterRx= -49.7 dBm  CNR= 24.5 dB  64QAM  10ms
+[  438.9s] n=4386 err=497  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 24.5 dB  64QAM  9ms
+[  440.0s] n=4396 err=497  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 25.5 dB  64QAM  9ms
+[  441.0s] n=4406 err=497  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 27.0 dB  64QAM  10ms
+[  442.0s] n=4416 err=497  SlaveTx=   4.6 dBm  MasterRx= -50.0 dBm  CNR= 27.5 dB  64QAM  9ms
+[  443.0s] n=4426 err=497  SlaveTx=   4.7 dBm  MasterRx= -50.2 dBm  CNR= 29.0 dB  64QAM  9ms
+[  444.0s] n=4436 err=497  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 28.5 dB  64QAM  9ms
+[  445.0s] n=4446 err=497  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 30.0 dB  64QAM  9ms
+[  446.0s] n=4456 err=497  SlaveTx=   4.7 dBm  MasterRx= -49.9 dBm  CNR= 29.5 dB  64QAM  9ms
+[  447.0s] n=4466 err=497  SlaveTx=   4.7 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  9ms
+[  448.0s] n=4476 err=497  SlaveTx=   4.8 dBm  MasterRx= -50.3 dBm  CNR= 31.0 dB  64QAM  9ms
+[  449.0s] n=4486 err=497  SlaveTx=   4.7 dBm  MasterRx= -49.8 dBm  CNR= 30.5 dB  64QAM  9ms
+[  450.0s] n=4496 err=497  SlaveTx=   4.8 dBm  MasterRx= -49.7 dBm  CNR= 30.5 dB  64QAM  9ms
+[  451.0s] n=4506 err=497  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 22.5 dB  64QAM  9ms
+[  452.0s] n=4516 err=497  SlaveTx=   4.9 dBm  MasterRx= -48.9 dBm  CNR= 24.5 dB  64QAM  9ms
+[  453.0s] n=4526 err=497  SlaveTx=   4.7 dBm  MasterRx= -49.9 dBm  CNR= 29.5 dB  64QAM  9ms
+[  454.0s] n=4536 err=497  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  455.0s] n=4546 err=497  SlaveTx=   4.7 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  9ms
+[  456.0s] n=4556 err=497  SlaveTx=   4.5 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  10ms
+[  457.0s] n=4566 err=497  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  458.0s] n=4576 err=497  SlaveTx=   4.7 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  10ms
+[  459.0s] n=4586 err=497  SlaveTx=   4.7 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  460.0s] n=4596 err=497  SlaveTx=   4.6 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  461.0s] n=4606 err=497  SlaveTx=   4.7 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  462.0s] n=4616 err=497  SlaveTx=   4.7 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  463.0s] n=4626 err=497  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  9ms
+[  464.0s] n=4636 err=497  SlaveTx=   4.6 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  465.0s] n=4646 err=497  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  10ms
+[  466.0s] n=4656 err=497  SlaveTx=   4.8 dBm  MasterRx= -49.7 dBm  CNR= 31.0 dB  64QAM  10ms
+[  467.0s] n=4666 err=497  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.5 dB  64QAM  11ms
+[  468.1s] n=4677 err=497  SlaveTx=   4.6 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[  469.1s] n=4687 err=497  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  470.1s] n=4697 err=497  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  471.1s] n=4707 err=497  SlaveTx=   4.5 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  472.1s] n=4717 err=497  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  9ms
+[  473.1s] n=4727 err=497  SlaveTx=   4.6 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  474.1s] n=4737 err=497  SlaveTx=   4.7 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  9ms
+[  475.1s] n=4747 err=497  SlaveTx=   4.6 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  9ms
+[  476.1s] n=4757 err=497  SlaveTx=   4.6 dBm  MasterRx= -50.2 dBm  CNR= 31.5 dB  64QAM  9ms
+[  477.1s] n=4767 err=497  SlaveTx=   4.7 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  478.1s] n=4777 err=497  SlaveTx=   4.6 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  479.1s] n=4787 err=497  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  480.1s] n=4797 err=497  SlaveTx=   4.3 dBm  MasterRx= -56.6 dBm  CNR= 18.0 dB  64QAM  9ms
+[  481.1s] n=4807 err=497  SlaveTx=   4.4 dBm  MasterRx= -49.6 dBm  CNR= 28.0 dB  64QAM  9ms
+[  482.1s] n=4817 err=497  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 30.5 dB  64QAM  9ms
+[  483.1s] n=4827 err=497  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  484.1s] n=4837 err=497  SlaveTx=   4.7 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[  485.1s] n=4847 err=497  SlaveTx=   4.7 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  486.1s] n=4857 err=497  SlaveTx=   4.7 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  9ms
+[  487.1s] n=4867 err=497  SlaveTx=   4.7 dBm  MasterRx= -50.2 dBm  CNR= 28.5 dB  64QAM  9ms
+[  488.1s] n=4877 err=497  SlaveTx=   4.7 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  9ms
+[  489.1s] n=4887 err=497  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 30.0 dB  64QAM  9ms
+[  490.1s] n=4897 err=497  SlaveTx=   4.7 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  9ms
+[  491.1s] n=4907 err=497  SlaveTx=   4.6 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  492.1s] n=4917 err=497  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  9ms
+[  493.1s] n=4927 err=497  SlaveTx=   4.7 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  9ms
+[  494.1s] n=4937 err=497  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  10ms
+[  495.2s] n=4948 err=497  SlaveTx=   4.6 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  496.2s] n=4958 err=497  SlaveTx=   4.7 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  9ms
+[  497.2s] n=4968 err=497  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 30.5 dB  64QAM  9ms
+[  498.2s] n=4978 err=497  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  499.2s] n=4988 err=497  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  10ms
+[  500.2s] n=4998 err=497  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  10ms
+[  501.2s] n=5008 err=497  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  10ms
+[  502.3s] n=5019 err=497  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 30.0 dB  64QAM  13ms
+[  503.4s] n=5030 err=497  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  504.4s] n=5040 err=497  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  505.4s] n=5050 err=497  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 29.5 dB  64QAM  9ms
+[  506.4s] n=5060 err=497  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 30.0 dB  64QAM  9ms
+[  507.4s] n=5070 err=497  SlaveTx=   4.7 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  508.4s] n=5080 err=497  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 30.5 dB  64QAM  9ms
+[  509.4s] n=5090 err=497  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  510.4s] n=5100 err=497  SlaveTx=   4.7 dBm  MasterRx= -50.5 dBm  CNR= 23.0 dB  64QAM  9ms
+[  511.4s] n=5110 err=497  SlaveTx=   4.4 dBm  MasterRx= -60.2 dBm  CNR= 17.5 dB  64QAM  10ms
+[  512.4s] n=5120 err=497  SlaveTx=   4.1 dBm  MasterRx= -50.3 dBm  CNR= 29.5 dB  64QAM  10ms
+[  513.4s] n=5130 err=497  SlaveTx=   4.7 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  10ms
+[  514.4s] n=5140 err=497  SlaveTx=   4.8 dBm  MasterRx= -54.0 dBm  CNR= 25.0 dB  64QAM  9ms
+[  515.4s] n=5150 err=507  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[  516.4s] n=5160 err=517  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[  517.4s] n=5170 err=527  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[  518.4s] n=5180 err=537  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[  519.4s] n=5190 err=547  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[  520.4s] n=5200 err=557  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[  521.4s] n=5210 err=567  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  8ms
+[  522.4s] n=5220 err=577  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  8ms
+[  523.4s] n=5230 err=587  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[  524.4s] n=5240 err=597  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[  525.4s] n=5250 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 16.0 dB  64QAM  11ms
+[  526.4s] n=5260 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 17.0 dB  64QAM  11ms
+[  527.4s] n=5270 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 18.0 dB  64QAM  10ms
+[  529.2s] n=5276 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.7 dBm  CNR= 18.5 dB  64QAM  1139ms
+[  530.2s] n=5287 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.7 dBm  CNR= 21.5 dB  64QAM  20ms
+[  531.2s] n=5297 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 23.0 dB  64QAM  21ms
+[  532.2s] n=5307 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 25.0 dB  64QAM  20ms
+[  533.3s] n=5318 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 25.5 dB  64QAM  9ms
+[  534.3s] n=5328 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 27.5 dB  64QAM  9ms
+[  535.3s] n=5338 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 28.5 dB  64QAM  9ms
+[  536.3s] n=5348 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 28.5 dB  64QAM  9ms
+[  537.3s] n=5358 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 29.0 dB  64QAM  9ms
+[  538.3s] n=5368 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  10ms
+[  539.3s] n=5378 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 29.5 dB  64QAM  10ms
+[  540.3s] n=5388 err=597  SlaveTx=   4.7 dBm  MasterRx= -49.9 dBm  CNR= 29.5 dB  64QAM  9ms
+[  541.3s] n=5398 err=597  SlaveTx=   4.7 dBm  MasterRx= -49.6 dBm  CNR= 31.0 dB  64QAM  10ms
+[  542.3s] n=5408 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  543.3s] n=5418 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 30.0 dB  64QAM  17ms
+[  544.4s] n=5429 err=597  SlaveTx=   4.6 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  9ms
+[  545.4s] n=5439 err=597  SlaveTx=   4.6 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  9ms
+[  546.4s] n=5449 err=597  SlaveTx=   4.7 dBm  MasterRx= -49.9 dBm  CNR= 30.0 dB  64QAM  9ms
+[  547.4s] n=5459 err=597  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  9ms
+[  548.4s] n=5469 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  9ms
+[  549.4s] n=5479 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.7 dBm  CNR= 31.0 dB  64QAM  10ms
+[  550.4s] n=5489 err=597  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  551.4s] n=5499 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  10ms
+[  552.4s] n=5509 err=597  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[  553.4s] n=5519 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  554.4s] n=5529 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  555.4s] n=5539 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  9ms
+[  556.4s] n=5549 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[  557.4s] n=5559 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  558.4s] n=5569 err=597  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  10ms
+[  559.4s] n=5579 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  560.4s] n=5589 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.5 dB  64QAM  10ms
+[  561.4s] n=5599 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 30.5 dB  64QAM  10ms
+[  562.4s] n=5609 err=597  SlaveTx=   4.6 dBm  MasterRx= -49.7 dBm  CNR= 31.0 dB  64QAM  9ms
+[  563.4s] n=5619 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  564.4s] n=5629 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  9ms
+[  565.4s] n=5639 err=597  SlaveTx=   4.7 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[  566.4s] n=5649 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.2 dBm  CNR= 30.5 dB  64QAM  10ms
+[  567.4s] n=5659 err=597  SlaveTx=   4.7 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[  568.4s] n=5669 err=597  SlaveTx=   4.6 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  569.4s] n=5679 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.2 dBm  CNR= 31.5 dB  64QAM  9ms
+[  570.4s] n=5689 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  571.4s] n=5699 err=597  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 30.0 dB  64QAM  9ms
+[  572.4s] n=5709 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  573.4s] n=5719 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  574.4s] n=5729 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  11ms
+[  575.5s] n=5740 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  9ms
+[  576.5s] n=5750 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  577.5s] n=5760 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  578.5s] n=5770 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  579.5s] n=5780 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  580.5s] n=5790 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  16ms
+[  581.6s] n=5801 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  9ms
+[  582.6s] n=5811 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  583.6s] n=5821 err=597  SlaveTx=   4.6 dBm  MasterRx= -50.2 dBm  CNR= 30.5 dB  64QAM  10ms
+[  584.6s] n=5831 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  585.6s] n=5841 err=597  SlaveTx=   4.7 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  586.6s] n=5851 err=597  SlaveTx=   4.7 dBm  MasterRx= -49.9 dBm  CNR= 30.0 dB  64QAM  9ms
+[  587.6s] n=5861 err=597  SlaveTx=   4.6 dBm  MasterRx= -49.9 dBm  CNR= 30.0 dB  64QAM  9ms
+[  588.6s] n=5871 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.5 dB  64QAM  9ms
+[  589.6s] n=5881 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  590.6s] n=5891 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  9ms
+[  591.6s] n=5901 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  10ms
+[  592.6s] n=5911 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  593.6s] n=5921 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  594.6s] n=5931 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  595.6s] n=5941 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  596.6s] n=5951 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  9ms
+[  597.6s] n=5961 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 30.5 dB  64QAM  10ms
+[  598.6s] n=5971 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.3 dBm  CNR= 31.5 dB  64QAM  9ms
+[  599.6s] n=5981 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  600.6s] n=5991 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.5 dB  64QAM  9ms
+[  601.6s] n=6001 err=597  SlaveTx=   4.7 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  602.6s] n=6011 err=597  SlaveTx=   4.6 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  10ms
+[  603.7s] n=6022 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  604.7s] n=6032 err=597  SlaveTx=   4.5 dBm  MasterRx= -50.2 dBm  CNR= 30.0 dB  64QAM  10ms
+[  605.7s] n=6042 err=597  SlaveTx=   4.6 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[  606.7s] n=6052 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  607.7s] n=6062 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  10ms
+[  608.7s] n=6072 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  9ms
+[  609.7s] n=6082 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  9ms
+[  610.7s] n=6092 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 30.5 dB  64QAM  9ms
+[  611.7s] n=6102 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  9ms
+[  612.7s] n=6112 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  613.7s] n=6122 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  10ms
+[  614.7s] n=6132 err=597  SlaveTx=   4.6 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  615.7s] n=6142 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  616.7s] n=6152 err=597  SlaveTx=   4.6 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  10ms
+[  617.7s] n=6162 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  618.7s] n=6172 err=597  SlaveTx=   4.7 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  619.7s] n=6182 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 29.5 dB  64QAM  10ms
+[  620.7s] n=6192 err=597  SlaveTx=   4.6 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  10ms
+[  621.7s] n=6202 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  9ms
+[  622.7s] n=6212 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  9ms
+[  623.7s] n=6222 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  9ms
+[  624.7s] n=6232 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  625.8s] n=6242 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  626.8s] n=6252 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 30.5 dB  64QAM  9ms
+[  627.8s] n=6262 err=597  SlaveTx=   4.6 dBm  MasterRx= -50.2 dBm  CNR= 30.5 dB  64QAM  9ms
+[  628.8s] n=6272 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  9ms
+[  629.8s] n=6282 err=597  SlaveTx=   4.7 dBm  MasterRx= -49.8 dBm  CNR= 30.5 dB  64QAM  10ms
+[  630.8s] n=6292 err=597  SlaveTx=   4.6 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  9ms
+[  631.8s] n=6302 err=597  SlaveTx=   4.7 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  10ms
+[  632.8s] n=6312 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  10ms
+[  633.8s] n=6322 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  634.8s] n=6332 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[  635.8s] n=6342 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.5 dB  64QAM  10ms
+[  636.8s] n=6352 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 30.5 dB  64QAM  10ms
+[  637.8s] n=6362 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.2 dBm  CNR= 30.5 dB  64QAM  10ms
+[  638.8s] n=6372 err=597  SlaveTx=   4.7 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  639.8s] n=6382 err=597  SlaveTx=   4.6 dBm  MasterRx= -49.8 dBm  CNR= 30.5 dB  64QAM  10ms
+[  640.8s] n=6392 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.2 dBm  CNR= 29.5 dB  64QAM  9ms
+[  641.8s] n=6402 err=597  SlaveTx=   4.7 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  10ms
+[  642.8s] n=6412 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  12ms
+[  643.9s] n=6423 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  645.0s] n=6434 err=597  SlaveTx=   4.7 dBm  MasterRx= -49.8 dBm  CNR= 30.5 dB  64QAM  10ms
+[  646.1s] n=6445 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  10ms
+[  647.1s] n=6455 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  9ms
+[  648.1s] n=6465 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[  649.1s] n=6475 err=597  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 30.5 dB  64QAM  10ms
+[  650.1s] n=6485 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  651.1s] n=6495 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  652.1s] n=6505 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  9ms
+[  653.1s] n=6515 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  654.1s] n=6525 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  10ms
+[  655.1s] n=6535 err=597  SlaveTx=   4.7 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  656.1s] n=6545 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  657.1s] n=6555 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  658.1s] n=6565 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  9ms
+[  659.1s] n=6575 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  660.1s] n=6585 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  661.1s] n=6595 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  662.1s] n=6605 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  10ms
+[  663.1s] n=6615 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  10ms
+[  664.1s] n=6625 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[  665.1s] n=6635 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  666.1s] n=6645 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[  667.1s] n=6655 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.5 dB  64QAM  9ms
+[  668.1s] n=6665 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  669.1s] n=6675 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.5 dB  64QAM  10ms
+[  670.1s] n=6685 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  671.1s] n=6695 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  672.1s] n=6705 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  673.1s] n=6715 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  674.1s] n=6725 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  675.1s] n=6735 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  676.1s] n=6745 err=597  SlaveTx=   4.7 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  677.1s] n=6755 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  678.1s] n=6765 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  679.1s] n=6775 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  680.1s] n=6785 err=597  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  681.1s] n=6795 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  682.1s] n=6805 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  683.1s] n=6815 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[  684.1s] n=6825 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  685.1s] n=6835 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  686.1s] n=6845 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[  687.1s] n=6855 err=597  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  688.1s] n=6865 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  10ms
+[  689.1s] n=6875 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  10ms
+[  690.1s] n=6885 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.3 dBm  CNR= 31.0 dB  64QAM  9ms
+[  691.1s] n=6895 err=597  SlaveTx=   4.7 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  692.1s] n=6905 err=597  SlaveTx=   4.7 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  693.1s] n=6915 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  694.1s] n=6925 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  9ms
+[  695.1s] n=6935 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  10ms
+[  696.1s] n=6945 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  697.1s] n=6955 err=597  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  9ms
+[  698.1s] n=6965 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.5 dB  64QAM  10ms
+[  699.1s] n=6975 err=597  SlaveTx=   4.7 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[  700.1s] n=6985 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[  701.1s] n=6995 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  10ms
+[  702.1s] n=7005 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  703.1s] n=7015 err=597  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  704.1s] n=7025 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  705.1s] n=7035 err=597  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  9ms
+[  706.1s] n=7045 err=597  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  10ms
+[  707.2s] n=7056 err=597  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  10ms
+[  708.2s] n=7066 err=597  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.5 dB  64QAM  10ms
+[  709.2s] n=7076 err=597  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  710.2s] n=7086 err=597  SlaveTx=   4.7 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  10ms
+[  711.2s] n=7096 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  712.2s] n=7106 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  713.2s] n=7116 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  11ms
+[  714.3s] n=7127 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  715.3s] n=7137 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  716.3s] n=7147 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.2 dBm  CNR= 31.5 dB  64QAM  10ms
+[  717.3s] n=7157 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  10ms
+[  718.3s] n=7167 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  9ms
+[  719.3s] n=7177 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  10ms
+[  720.3s] n=7187 err=597  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  10ms
+[  721.3s] n=7197 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[  722.3s] n=7207 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[  723.3s] n=7217 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  724.3s] n=7227 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  725.3s] n=7237 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  726.3s] n=7247 err=597  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  727.3s] n=7257 err=597  SlaveTx=   4.9 dBm  MasterRx= -50.3 dBm  CNR= 30.5 dB  64QAM  10ms
+[  728.3s] n=7267 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  729.3s] n=7277 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  730.3s] n=7287 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  731.3s] n=7297 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  10ms
+[  732.3s] n=7307 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  10ms
+[  733.3s] n=7317 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  734.3s] n=7327 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  9ms
+[  735.3s] n=7337 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  736.3s] n=7347 err=597  SlaveTx=   4.7 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  737.3s] n=7357 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[  738.3s] n=7367 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  10ms
+[  739.3s] n=7377 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  10ms
+[  740.3s] n=7387 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  10ms
+[  741.3s] n=7397 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  9ms
+[  742.3s] n=7407 err=597  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  743.3s] n=7417 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.7 dBm  CNR= 31.0 dB  64QAM  9ms
+[  744.3s] n=7427 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  745.4s] n=7437 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  746.4s] n=7447 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[  747.4s] n=7457 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  748.4s] n=7467 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  749.4s] n=7477 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  750.4s] n=7487 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  17ms
+[  751.5s] n=7498 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  752.5s] n=7508 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  9ms
+[  753.5s] n=7518 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[  754.5s] n=7528 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  9ms
+[  755.5s] n=7538 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  10ms
+[  756.5s] n=7548 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  10ms
+[  757.5s] n=7558 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[  758.5s] n=7568 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  759.5s] n=7578 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  10ms
+[  760.5s] n=7588 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[  761.5s] n=7598 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.3 dBm  CNR= 31.0 dB  64QAM  9ms
+[  762.5s] n=7608 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.3 dBm  CNR= 31.0 dB  64QAM  10ms
+[  763.5s] n=7618 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  12ms
+[  764.6s] n=7629 err=597  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[  765.6s] n=7639 err=597  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  766.6s] n=7649 err=597  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  767.6s] n=7659 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  768.6s] n=7669 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  769.6s] n=7679 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  10ms
+[  770.6s] n=7689 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  771.6s] n=7699 err=597  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  772.6s] n=7709 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[  773.6s] n=7719 err=597  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  774.6s] n=7729 err=597  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  775.6s] n=7739 err=597  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  9ms
+[  776.6s] n=7749 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.5 dB  64QAM  10ms
+[  777.6s] n=7759 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  778.6s] n=7769 err=597  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  10ms
+[  779.6s] n=7779 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  780.6s] n=7789 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.7 dBm  CNR= 31.0 dB  64QAM  10ms
+[  781.6s] n=7799 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  782.6s] n=7809 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  783.6s] n=7819 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  12ms
+[  784.7s] n=7830 err=597  SlaveTx=   4.7 dBm  MasterRx= -50.2 dBm  CNR= 32.0 dB  64QAM  10ms
+[  785.7s] n=7840 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  786.7s] n=7850 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  787.7s] n=7860 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  10ms
+[  788.8s] n=7871 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.7 dBm  CNR= 31.0 dB  64QAM  9ms
+[  789.8s] n=7881 err=597  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  790.8s] n=7891 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  9ms
+[  791.8s] n=7901 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  792.8s] n=7911 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[  793.8s] n=7921 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  794.8s] n=7931 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  9ms
+[  795.8s] n=7941 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  9ms
+[  796.8s] n=7951 err=597  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  9ms
+[  797.8s] n=7961 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  798.8s] n=7971 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  799.8s] n=7981 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  9ms
+[  800.8s] n=7991 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  801.8s] n=8001 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  9ms
+[  802.8s] n=8011 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  803.8s] n=8021 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  804.8s] n=8031 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  805.8s] n=8041 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  806.8s] n=8051 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  10ms
+[  807.8s] n=8061 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  808.8s] n=8071 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  809.8s] n=8081 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[  810.8s] n=8091 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  811.8s] n=8101 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  812.8s] n=8111 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[  813.8s] n=8121 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.4 dBm  CNR= 31.5 dB  64QAM  9ms
+[  814.8s] n=8131 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  18ms
+[  815.9s] n=8142 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  816.9s] n=8152 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[  817.9s] n=8162 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  818.9s] n=8172 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  10ms
+[  819.9s] n=8182 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  820.9s] n=8192 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  821.9s] n=8202 err=597  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 30.5 dB  64QAM  13ms
+[  823.0s] n=8213 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.7 dBm  CNR= 31.0 dB  64QAM  9ms
+[  824.0s] n=8223 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  825.0s] n=8233 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  10ms
+[  826.0s] n=8243 err=597  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  10ms
+[  827.0s] n=8253 err=597  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  10ms
+[  828.0s] n=8263 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 30.5 dB  64QAM  9ms
+[  829.0s] n=8273 err=597  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[  830.0s] n=8283 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  9ms
+[  831.0s] n=8293 err=597  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  9ms
+[  832.0s] n=8303 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[  833.1s] n=8313 err=597  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  38ms
+[  834.2s] n=8324 err=597  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  45ms
+[  835.2s] n=8335 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  836.2s] n=8345 err=597  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  837.2s] n=8355 err=597  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  838.2s] n=8365 err=597  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+  [2026-11-28T18:07:29.262] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:29.362] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:29.462] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:29.562] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:29.662] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:29.763] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:29.862] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:29.962] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:30.063] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:30.163] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:30.263] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:30.367] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:30.798] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:30.809] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:30.901] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:31.001] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:31.099] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:31.199] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:31.300] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:31.400] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:31.500] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:31.600] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:31.700] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:31.800] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:31.911] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:32.003] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:32.101] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:32.201] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:32.300] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:32.401] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:32.501] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:32.601] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:32.701] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:32.801] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:32.901] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:33.001] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:33.102] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:33.201] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:33.302] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:33.402] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:33.501] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:33.602] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:33.702] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:33.802] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:33.902] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:34.002] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:34.102] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:34.202] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:34.302] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:34.402] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:07:34.502] ⚠️ <urlopen error [Errno 111] Connection refused>
+[  844.5s] n=8425 err=648  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  12ms
+[  845.6s] n=8436 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  10ms
+[  846.7s] n=8447 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  10ms
+[  847.7s] n=8457 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.3 dBm  CNR= 31.0 dB  64QAM  10ms
+[  848.7s] n=8467 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  849.7s] n=8477 err=648  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  850.7s] n=8487 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  851.7s] n=8497 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  852.7s] n=8507 err=648  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[  853.7s] n=8517 err=648  SlaveTx=   4.8 dBm  MasterRx= -49.7 dBm  CNR= 31.0 dB  64QAM  9ms
+[  854.7s] n=8527 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  855.7s] n=8537 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  856.7s] n=8547 err=648  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  857.7s] n=8557 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  858.7s] n=8567 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  10ms
+[  859.8s] n=8578 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  9ms
+[  860.8s] n=8588 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  11ms
+[  861.9s] n=8599 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[  862.9s] n=8609 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  863.9s] n=8619 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  864.9s] n=8629 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  10ms
+[  865.9s] n=8639 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  866.9s] n=8649 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  867.9s] n=8659 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  868.9s] n=8669 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  869.9s] n=8679 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  870.9s] n=8689 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.3 dBm  CNR= 31.0 dB  64QAM  9ms
+[  871.9s] n=8699 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  872.9s] n=8709 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  10ms
+[  873.9s] n=8719 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  874.9s] n=8729 err=648  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[  875.9s] n=8739 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  876.9s] n=8749 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  10ms
+[  877.9s] n=8759 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  10ms
+[  879.0s] n=8770 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  880.0s] n=8780 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  881.0s] n=8790 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  882.0s] n=8800 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  9ms
+[  883.0s] n=8810 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  884.0s] n=8820 err=648  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  885.0s] n=8830 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  10ms
+[  886.0s] n=8840 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  887.0s] n=8850 err=648  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[  888.1s] n=8861 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  889.1s] n=8871 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  12ms
+[  890.2s] n=8882 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.5 dB  64QAM  20ms
+[  891.2s] n=8892 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  19ms
+[  892.2s] n=8902 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  18ms
+[  893.3s] n=8913 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  894.3s] n=8923 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  895.3s] n=8933 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  896.3s] n=8943 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  897.3s] n=8953 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  898.3s] n=8963 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  12ms
+[  899.4s] n=8974 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  11ms
+[  900.5s] n=8985 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  10ms
+[  901.5s] n=8995 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  902.5s] n=9005 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.3 dBm  CNR= 31.0 dB  64QAM  10ms
+[  903.5s] n=9015 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  904.5s] n=9025 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  905.5s] n=9035 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  10ms
+[  906.5s] n=9045 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  9ms
+[  907.5s] n=9055 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  9ms
+[  908.5s] n=9065 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  909.5s] n=9075 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[  910.5s] n=9085 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  911.5s] n=9095 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  10ms
+[  912.5s] n=9105 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  913.5s] n=9115 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  914.5s] n=9125 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  915.5s] n=9135 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  11ms
+[  916.6s] n=9146 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  917.6s] n=9156 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[  918.6s] n=9166 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  919.6s] n=9176 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  920.6s] n=9186 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  921.6s] n=9196 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[  922.6s] n=9206 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  17ms
+[  923.7s] n=9217 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  924.7s] n=9227 err=648  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  9ms
+[  925.7s] n=9237 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  12ms
+[  926.8s] n=9248 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  10ms
+[  927.9s] n=9259 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  9ms
+[  928.9s] n=9269 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.3 dBm  CNR= 31.0 dB  64QAM  10ms
+[  929.9s] n=9279 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[  930.9s] n=9289 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.5 dB  64QAM  9ms
+[  931.9s] n=9299 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  10ms
+[  932.9s] n=9309 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  933.9s] n=9319 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  934.9s] n=9329 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  935.9s] n=9339 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  936.9s] n=9349 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  938.0s] n=9359 err=648  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  939.0s] n=9369 err=648  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  940.0s] n=9379 err=648  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  941.0s] n=9389 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.5 dB  64QAM  18ms
+[  942.1s] n=9400 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  943.1s] n=9410 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  944.1s] n=9420 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.3 dBm  CNR= 31.0 dB  64QAM  9ms
+[  945.1s] n=9430 err=648  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.5 dB  64QAM  9ms
+[  946.1s] n=9440 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.7 dBm  CNR= 31.5 dB  64QAM  10ms
+[  947.1s] n=9450 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  10ms
+[  948.1s] n=9460 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[  949.1s] n=9470 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  950.1s] n=9480 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  951.1s] n=9490 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  952.1s] n=9500 err=648  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  953.1s] n=9510 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  954.1s] n=9520 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  955.1s] n=9530 err=648  SlaveTx=   4.8 dBm  MasterRx= -49.7 dBm  CNR= 31.0 dB  64QAM  9ms
+[  956.1s] n=9540 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  9ms
+[  957.1s] n=9550 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  958.1s] n=9560 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  9ms
+[  959.1s] n=9570 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  14ms
+[  960.2s] n=9581 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  961.2s] n=9591 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[  962.2s] n=9601 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  963.2s] n=9611 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  25ms
+[  964.3s] n=9622 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  10ms
+[  965.3s] n=9632 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  10ms
+[  966.3s] n=9642 err=648  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[  967.3s] n=9652 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  10ms
+[  968.3s] n=9662 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  969.3s] n=9672 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  11ms
+[  970.4s] n=9683 err=648  SlaveTx=   4.9 dBm  MasterRx= -60.1 dBm  CNR= 20.5 dB  64QAM  9ms
+[  971.4s] n=9693 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 29.5 dB  64QAM  10ms
+[  972.4s] n=9703 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 29.5 dB  64QAM  10ms
+[  973.4s] n=9713 err=648  SlaveTx=   2.9 dBm  MasterRx= -49.6 dBm  CNR= 23.0 dB  64QAM  10ms
+[  974.4s] n=9723 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  9ms
+[  975.4s] n=9733 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  976.4s] n=9743 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  977.4s] n=9753 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.5 dBm  CNR= 31.0 dB  64QAM  11ms
+[  978.5s] n=9764 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.3 dBm  CNR= 31.0 dB  64QAM  9ms
+[  979.5s] n=9774 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  9ms
+[  980.5s] n=9784 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  981.5s] n=9794 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  982.5s] n=9804 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  983.5s] n=9814 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  16ms
+[  984.6s] n=9825 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  985.6s] n=9835 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[  986.6s] n=9845 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  987.6s] n=9855 err=648  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  9ms
+[  988.6s] n=9865 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[  989.6s] n=9875 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  10ms
+[  990.6s] n=9885 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[  991.6s] n=9895 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.3 dBm  CNR= 31.0 dB  64QAM  10ms
+[  992.6s] n=9905 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  993.6s] n=9915 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.3 dBm  CNR= 31.0 dB  64QAM  9ms
+[  994.6s] n=9925 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[  995.6s] n=9935 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  9ms
+[  996.6s] n=9945 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[  997.6s] n=9955 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  10ms
+[  998.6s] n=9965 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[  999.6s] n=9975 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1000.6s] n=9985 err=648  SlaveTx=   4.9 dBm  MasterRx= -50.3 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1001.6s] n=9995 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1002.6s] n=10005 err=648  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  17ms
+[ 1003.7s] n=10016 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  10ms
+[ 1004.7s] n=10026 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 28.5 dB  64QAM  10ms
+[ 1005.7s] n=10036 err=648  SlaveTx=   4.8 dBm  MasterRx= -52.4 dBm  CNR= 24.0 dB  64QAM  9ms
+[ 1006.7s] n=10046 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.9 dBm  CNR= 28.0 dB  64QAM  10ms
+[ 1007.7s] n=10056 err=648  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 30.0 dB  64QAM  9ms
+[ 1008.7s] n=10066 err=648  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1009.7s] n=10076 err=648  SlaveTx=   4.9 dBm  MasterRx= -53.7 dBm  CNR= 24.5 dB  64QAM  15ms
+[ 1010.8s] n=10087 err=657  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[ 1011.8s] n=10097 err=667  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[ 1012.8s] n=10107 err=677  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  10ms
+[ 1013.8s] n=10117 err=687  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[ 1014.8s] n=10127 err=697  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[ 1015.8s] n=10137 err=707  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[ 1016.8s] n=10147 err=717  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[ 1017.8s] n=10157 err=727  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[ 1018.8s] n=10167 err=737  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  8ms
+[ 1019.8s] n=10177 err=747  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[ 1020.8s] n=10187 err=748  SlaveTx=   4.9 dBm  MasterRx= -49.7 dBm  CNR= 16.5 dB  64QAM  10ms
+[ 1021.8s] n=10197 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 17.5 dB  64QAM  10ms
+[ 1022.8s] n=10207 err=748  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 18.5 dB  64QAM  10ms
+[ 1023.8s] n=10217 err=748  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 20.0 dB  64QAM  10ms
+[ 1024.8s] n=10227 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 21.0 dB  64QAM  11ms
+[ 1025.8s] n=10237 err=748  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 23.0 dB  64QAM  10ms
+[ 1026.9s] n=10248 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 24.0 dB  64QAM  9ms
+[ 1027.9s] n=10258 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 24.5 dB  64QAM  10ms
+[ 1029.0s] n=10269 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 26.5 dB  64QAM  15ms
+[ 1030.1s] n=10280 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 28.0 dB  64QAM  9ms
+[ 1031.1s] n=10290 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 29.0 dB  64QAM  10ms
+[ 1032.1s] n=10300 err=748  SlaveTx=   4.9 dBm  MasterRx= -49.7 dBm  CNR= 29.5 dB  64QAM  10ms
+[ 1033.1s] n=10310 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  10ms
+[ 1034.1s] n=10320 err=748  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  10ms
+[ 1035.1s] n=10330 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.4 dBm  CNR= 30.5 dB  64QAM  9ms
+[ 1036.1s] n=10340 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1037.1s] n=10350 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.3 dBm  CNR= 30.5 dB  64QAM  10ms
+[ 1038.1s] n=10360 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  11ms
+[ 1039.1s] n=10370 err=748  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1040.2s] n=10381 err=748  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  17ms
+[ 1041.2s] n=10391 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  17ms
+[ 1042.3s] n=10402 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1043.3s] n=10412 err=748  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1044.3s] n=10422 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1045.3s] n=10432 err=748  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1046.3s] n=10442 err=748  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.5 dB  64QAM  15ms
+[ 1047.3s] n=10452 err=748  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  15ms
+[ 1048.4s] n=10463 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  9ms
+[ 1049.4s] n=10473 err=748  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  9ms
+[ 1050.4s] n=10483 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1051.4s] n=10493 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.3 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1052.4s] n=10503 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  10ms
+[ 1053.4s] n=10513 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  10ms
+[ 1054.4s] n=10523 err=748  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1055.4s] n=10533 err=748  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1056.4s] n=10543 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1057.4s] n=10553 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  9ms
+[ 1058.5s] n=10563 err=748  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1059.5s] n=10573 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1060.5s] n=10583 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  9ms
+[ 1061.5s] n=10593 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1062.5s] n=10603 err=748  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1063.5s] n=10613 err=748  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 30.5 dB  64QAM  10ms
+[ 1064.5s] n=10623 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.4 dBm  CNR= 29.5 dB  64QAM  10ms
+[ 1065.5s] n=10633 err=748  SlaveTx=   4.8 dBm  MasterRx= -56.0 dBm  CNR= 22.5 dB  64QAM  10ms
+[ 1066.6s] n=10644 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  9ms
+[ 1067.6s] n=10654 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  9ms
+[ 1068.6s] n=10664 err=748  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.5 dB  64QAM  9ms
+[ 1069.6s] n=10674 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  9ms
+[ 1070.6s] n=10684 err=748  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1071.6s] n=10694 err=748  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.5 dB  64QAM  9ms
+[ 1072.6s] n=10704 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  10ms
+[ 1073.6s] n=10714 err=748  SlaveTx=   4.9 dBm  MasterRx= -53.8 dBm  CNR= 22.0 dB  64QAM  9ms
+[ 1074.6s] n=10724 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 30.0 dB  64QAM  9ms
+[ 1075.6s] n=10734 err=748  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1076.6s] n=10744 err=748  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.5 dB  64QAM  9ms
+[ 1077.6s] n=10754 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.4 dBm  CNR= 30.5 dB  64QAM  9ms
+[ 1078.6s] n=10764 err=748  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.5 dB  64QAM  9ms
+[ 1079.6s] n=10774 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  9ms
+[ 1080.6s] n=10784 err=748  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1081.6s] n=10794 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1082.6s] n=10804 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1083.6s] n=10814 err=748  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1084.6s] n=10824 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  9ms
+[ 1085.6s] n=10834 err=748  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1086.6s] n=10844 err=748  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1087.6s] n=10854 err=748  SlaveTx=   4.9 dBm  MasterRx= -49.7 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1088.6s] n=10864 err=748  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1089.6s] n=10874 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1090.6s] n=10884 err=748  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1091.6s] n=10894 err=748  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1092.6s] n=10904 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1093.6s] n=10914 err=748  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1094.6s] n=10924 err=748  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1095.6s] n=10934 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1096.6s] n=10944 err=748  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1097.6s] n=10954 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.3 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1098.6s] n=10964 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1099.6s] n=10974 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1100.6s] n=10984 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  9ms
+[ 1101.6s] n=10994 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1102.6s] n=11004 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1103.6s] n=11014 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1104.6s] n=11024 err=748  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1105.6s] n=11034 err=748  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.5 dB  64QAM  10ms
+[ 1106.6s] n=11044 err=748  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1107.6s] n=11054 err=748  SlaveTx=   4.8 dBm  MasterRx= -49.7 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1108.6s] n=11064 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1109.6s] n=11074 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1110.6s] n=11084 err=748  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1111.6s] n=11094 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  12ms
+[ 1112.7s] n=11105 err=748  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  11ms
+[ 1113.8s] n=11116 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1114.8s] n=11126 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1115.8s] n=11136 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1116.8s] n=11146 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1117.8s] n=11156 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1118.8s] n=11166 err=748  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1119.8s] n=11176 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1120.8s] n=11186 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1121.8s] n=11196 err=748  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1122.8s] n=11206 err=748  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 30.5 dB  64QAM  9ms
+[ 1123.8s] n=11216 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1124.8s] n=11226 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1125.8s] n=11236 err=748  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1126.8s] n=11246 err=748  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1127.8s] n=11256 err=748  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1128.8s] n=11266 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1129.8s] n=11276 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1130.8s] n=11286 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  10ms
+[ 1131.8s] n=11296 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  16ms
+[ 1132.8s] n=11306 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  17ms
+[ 1133.9s] n=11317 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1134.9s] n=11327 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1135.9s] n=11337 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1136.9s] n=11347 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1137.9s] n=11357 err=748  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  10ms
+[ 1138.9s] n=11367 err=748  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  10ms
+[ 1139.9s] n=11377 err=748  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1140.9s] n=11387 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1141.9s] n=11397 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1142.9s] n=11407 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  10ms
+[ 1143.9s] n=11417 err=748  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1144.9s] n=11427 err=748  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  9ms
+[ 1145.9s] n=11437 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1146.9s] n=11447 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  19ms
+[ 1148.0s] n=11458 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1149.0s] n=11468 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1150.0s] n=11478 err=748  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  9ms
+[ 1151.0s] n=11488 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1152.0s] n=11498 err=748  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1153.0s] n=11508 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1154.1s] n=11519 err=748  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1155.1s] n=11529 err=748  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1156.1s] n=11539 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1157.1s] n=11549 err=748  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  10ms
+[ 1158.2s] n=11560 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1159.2s] n=11570 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  9ms
+[ 1160.2s] n=11580 err=748  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1161.2s] n=11590 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.5 dB  64QAM  10ms
+[ 1162.2s] n=11600 err=748  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1163.2s] n=11610 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1164.2s] n=11620 err=748  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1165.2s] n=11630 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1166.2s] n=11640 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1167.2s] n=11650 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 30.5 dB  64QAM  10ms
+[ 1168.2s] n=11660 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  14ms
+[ 1169.2s] n=11670 err=748  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  20ms
+[ 1170.3s] n=11681 err=748  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1171.3s] n=11691 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1172.3s] n=11701 err=748  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  9ms
+[ 1173.3s] n=11711 err=748  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  10ms
+[ 1174.3s] n=11721 err=748  SlaveTx=   4.8 dBm  MasterRx= -48.4 dBm  CNR= 20.5 dB  64QAM  9ms
+[ 1175.3s] n=11731 err=756  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[ 1176.3s] n=11741 err=766  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  10ms
+[ 1177.3s] n=11751 err=776  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  10ms
+[ 1178.3s] n=11761 err=786  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  9ms
+[ 1179.3s] n=11771 err=796  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  10ms
+[ 1180.6s] n=11780 err=805  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  403ms
+[ 1181.7s] n=11785 err=810  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  257ms
+[ 1182.7s] n=11789 err=814  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  401ms
+[ 1183.7s] n=11794 err=819  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  235ms
+[ 1184.7s] n=11798 err=822  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 16.0 dB  64QAM  402ms
+[ 1185.7s] n=11803 err=822  SlaveTx=   4.8 dBm  MasterRx= -49.7 dBm  CNR= 16.5 dB  64QAM  206ms
+[ 1186.7s] n=11807 err=822  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 17.5 dB  64QAM  400ms
+[ 1187.7s] n=11812 err=822  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 18.5 dB  64QAM  183ms
+[ 1188.7s] n=11816 err=822  SlaveTx=   4.8 dBm  MasterRx= -49.6 dBm  CNR= 20.0 dB  64QAM  401ms
+[ 1189.7s] n=11821 err=822  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 21.0 dB  64QAM  160ms
+[ 1190.7s] n=11825 err=822  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 22.0 dB  64QAM  401ms
+[ 1191.7s] n=11830 err=822  SlaveTx=   4.8 dBm  MasterRx= -49.7 dBm  CNR= 23.0 dB  64QAM  111ms
+[ 1192.7s] n=11834 err=822  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 24.5 dB  64QAM  399ms
+[ 1193.7s] n=11839 err=822  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 26.0 dB  64QAM  88ms
+[ 1194.7s] n=11842 err=822  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 27.5 dB  64QAM  399ms
+[ 1195.7s] n=11846 err=822  SlaveTx=   4.9 dBm  MasterRx= -49.7 dBm  CNR= 28.5 dB  64QAM  67ms
+[ 1196.7s] n=11849 err=822  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 29.5 dB  64QAM  401ms
+[ 1197.7s] n=11854 err=822  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 30.0 dB  64QAM  37ms
+[ 1198.7s] n=11858 err=822  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 30.0 dB  64QAM  273ms
+[ 1199.7s] n=11863 err=822  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  20ms
+[ 1201.2s] n=11868 err=822  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 30.0 dB  64QAM  500ms
+[ 1202.2s] n=11872 err=822  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 24.0 dB  64QAM  501ms
+[ 1203.2s] n=11876 err=822  SlaveTx=   5.0 dBm  MasterRx= -51.1 dBm  CNR= 24.5 dB  64QAM  500ms
+[ 1204.2s] n=11881 err=822  SlaveTx=   4.6 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  400ms
+[ 1205.2s] n=11885 err=822  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  500ms
+[ 1206.2s] n=11889 err=822  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  377ms
+[ 1207.2s] n=11893 err=822  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  401ms
+[ 1208.2s] n=11898 err=822  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 30.0 dB  64QAM  294ms
+[ 1209.2s] n=11902 err=822  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 28.5 dB  64QAM  369ms
+[ 1210.2s] n=11907 err=822  SlaveTx=   4.8 dBm  MasterRx= -49.7 dBm  CNR= 30.5 dB  64QAM  241ms
+[ 1211.2s] n=11911 err=822  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 30.5 dB  64QAM  316ms
+[ 1212.2s] n=11916 err=822  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  189ms
+[ 1213.2s] n=11920 err=822  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  263ms
+[ 1214.2s] n=11925 err=822  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  139ms
+[ 1215.7s] n=11929 err=822  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  499ms
+[ 1216.7s] n=11933 err=822  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  485ms
+[ 1217.7s] n=11936 err=822  SlaveTx=   4.9 dBm  MasterRx= -50.3 dBm  CNR= 31.5 dB  64QAM  499ms
+[ 1218.7s] n=11940 err=822  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  427ms
+[ 1219.7s] n=11943 err=822  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  500ms
+[ 1221.2s] n=11946 err=822  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  927ms
+[ 1222.2s] n=11948 err=822  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  955ms
+[ 1223.2s] n=11950 err=822  SlaveTx=   4.8 dBm  MasterRx= -49.7 dBm  CNR= 30.5 dB  64QAM  900ms
+[ 1224.3s] n=11952 err=822  SlaveTx=   4.9 dBm  MasterRx= -50.4 dBm  CNR= 24.0 dB  64QAM  507ms
+[ 1226.2s] n=11955 err=822  SlaveTx=   4.3 dBm  MasterRx= -49.6 dBm  CNR= 29.0 dB  64QAM  1000ms
+[ 1227.2s] n=11957 err=822  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 29.0 dB  64QAM  900ms
+[ 1228.3s] n=11959 err=822  SlaveTx=   4.0 dBm  MasterRx= -52.3 dBm  CNR= 24.0 dB  64QAM  502ms
+[ 1230.2s] n=11962 err=822  SlaveTx=   5.0 dBm  MasterRx= -50.3 dBm  CNR= 28.0 dB  64QAM  999ms
+[ 1231.2s] n=11965 err=822  SlaveTx=   3.5 dBm  MasterRx= -52.1 dBm  CNR= 24.0 dB  64QAM  491ms
+[ 1232.2s] n=11969 err=822  SlaveTx=   4.7 dBm  MasterRx= -51.0 dBm  CNR= 23.5 dB  64QAM  475ms
+[ 1233.3s] n=11975 err=822  SlaveTx=   4.9 dBm  MasterRx= -50.3 dBm  CNR= 27.0 dB  64QAM  26ms
+[ 1234.3s] n=11979 err=822  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 28.5 dB  64QAM  26ms
+[ 1235.3s] n=11984 err=822  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 30.0 dB  64QAM  27ms
+[ 1236.3s] n=11988 err=822  SlaveTx=   3.5 dBm  MasterRx= -49.8 dBm  CNR= 26.0 dB  64QAM  27ms
+[ 1237.3s] n=11993 err=822  SlaveTx=   3.1 dBm  MasterRx= -50.3 dBm  CNR= 28.5 dB  64QAM  29ms
+[ 1238.3s] n=11996 err=822  SlaveTx=   4.6 dBm  MasterRx= -49.7 dBm  CNR= 24.0 dB  64QAM  30ms
+[ 1239.3s] n=12001 err=822  SlaveTx=   4.6 dBm  MasterRx= -49.7 dBm  CNR= 29.0 dB  64QAM  31ms
+[ 1240.3s] n=12005 err=822  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  56ms
+[ 1241.3s] n=12010 err=822  SlaveTx=   4.9 dBm  MasterRx= -50.4 dBm  CNR= 29.5 dB  64QAM  57ms
+[ 1242.3s] n=12014 err=822  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 29.5 dB  64QAM  58ms
+[ 1243.3s] n=12019 err=822  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 29.5 dB  64QAM  58ms
+[ 1244.3s] n=12023 err=822  SlaveTx=   4.9 dBm  MasterRx= -49.6 dBm  CNR= 30.5 dB  64QAM  59ms
+[ 1245.3s] n=12028 err=822  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  61ms
+[ 1246.7s] n=12033 err=822  SlaveTx=   4.9 dBm  MasterRx= -49.7 dBm  CNR= 28.5 dB  64QAM  304ms
+[ 1247.8s] n=12038 err=822  SlaveTx=   5.0 dBm  MasterRx= -50.2 dBm  CNR= 30.5 dB  64QAM  462ms
+[ 1248.8s] n=12043 err=822  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 29.5 dB  64QAM  136ms
+[ 1249.8s] n=12047 err=822  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 28.5 dB  64QAM  435ms
+[ 1250.8s] n=12051 err=822  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 30.0 dB  64QAM  120ms
+[ 1252.2s] n=12055 err=822  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 29.5 dB  64QAM  434ms
+[ 1253.3s] n=12060 err=822  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 29.5 dB  64QAM  66ms
+[ 1254.3s] n=12063 err=822  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 29.0 dB  64QAM  93ms
+[ 1255.4s] n=12068 err=822  SlaveTx=   4.9 dBm  MasterRx= -50.3 dBm  CNR= 30.5 dB  64QAM  124ms
+[ 1256.4s] n=12072 err=822  SlaveTx=   5.0 dBm  MasterRx= -50.1 dBm  CNR= 30.0 dB  64QAM  124ms
+[ 1257.4s] n=12077 err=822  SlaveTx=   4.9 dBm  MasterRx= -50.3 dBm  CNR= 26.5 dB  64QAM  124ms
+[ 1258.4s] n=12081 err=822  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 29.5 dB  64QAM  125ms
+[ 1259.4s] n=12086 err=822  SlaveTx=   4.6 dBm  MasterRx= -50.1 dBm  CNR= 29.5 dB  64QAM  126ms
+[ 1260.4s] n=12090 err=822  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  127ms
+[ 1261.4s] n=12095 err=822  SlaveTx=   4.6 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  128ms
+[ 1262.4s] n=12099 err=822  SlaveTx=   4.7 dBm  MasterRx= -50.3 dBm  CNR= 28.5 dB  64QAM  129ms
+[ 1263.4s] n=12104 err=822  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 26.5 dB  64QAM  130ms
+[ 1264.4s] n=12108 err=822  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  132ms
+[ 1265.4s] n=12113 err=822  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  136ms
+[ 1266.8s] n=12118 err=822  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  397ms
+[ 1267.9s] n=12123 err=822  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  499ms
+[ 1268.9s] n=12126 err=822  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  497ms
+[ 1269.9s] n=12131 err=822  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  524ms
+[ 1270.9s] n=12135 err=822  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  500ms
+[ 1271.9s] n=12140 err=822  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  500ms
+[ 1272.9s] n=12144 err=822  SlaveTx=   4.9 dBm  MasterRx= -50.3 dBm  CNR= 31.0 dB  64QAM  501ms
+[ 1273.9s] n=12149 err=822  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  500ms
+[ 1274.9s] n=12153 err=822  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  499ms
+[ 1276.2s] n=12158 err=822  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  267ms
+[ 1277.2s] n=12162 err=822  SlaveTx=   4.9 dBm  MasterRx= -50.3 dBm  CNR= 30.5 dB  64QAM  307ms
+[ 1278.2s] n=12166 err=822  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  329ms
+[ 1279.3s] n=12169 err=822  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  334ms
+[ 1280.4s] n=12174 err=822  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  132ms
+[ 1281.4s] n=12178 err=822  SlaveTx=   4.9 dBm  MasterRx= -50.3 dBm  CNR= 30.5 dB  64QAM  159ms
+[ 1282.4s] n=12182 err=822  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  169ms
+[ 1283.4s] n=12186 err=822  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  187ms
+[ 1284.4s] n=12189 err=822  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  500ms
+[ 1285.4s] n=12191 err=822  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  500ms
+[ 1286.5s] n=12193 err=822  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 30.5 dB  64QAM  499ms
+[ 1287.5s] n=12195 err=822  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 25.0 dB  64QAM  215ms
+[ 1289.0s] n=12198 err=824  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  502ms
+[ 1290.0s] n=12200 err=826  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  538ms
+[ 1291.3s] n=12202 err=828  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  753ms
+[ 1292.3s] n=12207 err=833  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  253ms
+[ 1293.4s] n=12212 err=838  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  174ms
+[ 1294.5s] n=12217 err=843  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  257ms
+[ 1295.5s] n=12221 err=847  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  26ms
+[ 1296.5s] n=12225 err=851  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  277ms
+[ 1297.5s] n=12229 err=855  SlaveTx=    NA dBm  MasterRx=    NA dBm  CNR=  --- dB  64QAM  278ms
+[ 1298.5s] n=12234 err=858  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 16.0 dB  64QAM  278ms
+[ 1299.5s] n=12238 err=858  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 16.5 dB  64QAM  279ms
+[ 1300.7s] n=12244 err=858  SlaveTx=   4.8 dBm  MasterRx= -49.7 dBm  CNR= 18.0 dB  64QAM  213ms
+[ 1301.8s] n=12248 err=858  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 19.0 dB  64QAM  240ms
+[ 1302.8s] n=12253 err=858  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 20.0 dB  64QAM  266ms
+[ 1303.8s] n=12257 err=858  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 22.0 dB  64QAM  293ms
+[ 1304.9s] n=12262 err=858  SlaveTx=   4.8 dBm  MasterRx= -49.7 dBm  CNR= 23.0 dB  64QAM  318ms
+[ 1305.9s] n=12266 err=858  SlaveTx=   4.8 dBm  MasterRx= -49.6 dBm  CNR= 24.0 dB  64QAM  346ms
+[ 1306.9s] n=12271 err=858  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 26.0 dB  64QAM  372ms
+[ 1307.9s] n=12275 err=858  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 27.0 dB  64QAM  398ms
+[ 1309.0s] n=12279 err=858  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 28.5 dB  64QAM  504ms
+[ 1310.1s] n=12281 err=858  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 30.0 dB  64QAM  514ms
+[ 1311.3s] n=12284 err=858  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 29.5 dB  64QAM  235ms
+[ 1312.6s] n=12287 err=858  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  303ms
+[ 1314.1s] n=12289 err=858  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 29.0 dB  64QAM  805ms
+[ 1315.3s] n=12292 err=858  SlaveTx=   4.7 dBm  MasterRx= -51.1 dBm  CNR= 20.5 dB  64QAM  194ms
+[ 1316.3s] n=12294 err=858  SlaveTx=   5.0 dBm  MasterRx= -48.2 dBm  CNR= 25.0 dB  64QAM  195ms
+[ 1317.3s] n=12296 err=858  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 30.0 dB  64QAM  694ms
+[ 1318.6s] n=12299 err=858  SlaveTx=   4.8 dBm  MasterRx= -49.7 dBm  CNR= 29.0 dB  64QAM  463ms
+[ 1319.6s] n=12301 err=858  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 29.5 dB  64QAM  501ms
+[ 1321.1s] n=12304 err=858  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 30.5 dB  64QAM  838ms
+[ 1322.1s] n=12306 err=858  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  839ms
+[ 1323.3s] n=12309 err=858  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 30.0 dB  64QAM  660ms
+[ 1324.6s] n=12312 err=858  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  473ms
+[ 1325.6s] n=12314 err=858  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  500ms
+[ 1327.1s] n=12317 err=858  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  844ms
+[ 1328.1s] n=12319 err=858  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  851ms
+[ 1329.3s] n=12322 err=858  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  611ms
+[ 1330.3s] n=12324 err=858  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  171ms
+[ 1332.1s] n=12327 err=858  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  890ms
+[ 1333.3s] n=12330 err=858  SlaveTx=   4.8 dBm  MasterRx= -49.7 dBm  CNR= 31.0 dB  64QAM  608ms
+[ 1334.7s] n=12333 err=858  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  394ms
+[ 1335.7s] n=12335 err=858  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  526ms
+[ 1337.2s] n=12337 err=858  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  922ms
+[ 1338.4s] n=12339 err=858  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  738ms
+[ 1340.2s] n=12341 err=858  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  984ms
+[ 1341.7s] n=12343 err=858  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  1000ms
+[ 1343.2s] n=12345 err=858  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  920ms
+[ 1344.4s] n=12347 err=858  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  728ms
+[ 1346.2s] n=12349 err=858  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  959ms
+[ 1347.3s] n=12351 err=858  SlaveTx=   4.7 dBm  MasterRx= -50.2 dBm  CNR= 30.5 dB  64QAM  539ms
+[ 1348.3s] n=12352 err=858  SlaveTx=   4.9 dBm  MasterRx= -48.2 dBm  CNR= 22.0 dB  64QAM  1000ms
+[ 1349.7s] n=12354 err=858  SlaveTx=   5.0 dBm  MasterRx= -50.5 dBm  CNR= 29.5 dB  64QAM  994ms
+[ 1351.2s] n=12356 err=858  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  972ms
+[ 1352.3s] n=12358 err=858  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  496ms
+[ 1353.3s] n=12360 err=858  SlaveTx=   4.9 dBm  MasterRx= -49.7 dBm  CNR= 30.5 dB  64QAM  509ms
+[ 1354.8s] n=12362 err=858  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  512ms
+[ 1356.3s] n=12364 err=858  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  529ms
+[ 1358.3s] n=12366 err=858  SlaveTx=   4.5 dBm  MasterRx= -50.1 dBm  CNR= 30.0 dB  64QAM  1000ms
+[ 1359.3s] n=12367 err=858  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  1012ms
+[ 1360.3s] n=12368 err=858  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  1002ms
+[ 1361.3s] n=12369 err=858  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  1003ms
+[ 1362.3s] n=12370 err=858  SlaveTx=   4.7 dBm  MasterRx= -50.2 dBm  CNR= 30.5 dB  64QAM  1001ms
+[ 1363.3s] n=12371 err=858  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  1001ms
+[ 1364.3s] n=12372 err=858  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  1001ms
+[ 1365.3s] n=12373 err=858  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 30.5 dB  64QAM  1002ms
+[ 1366.3s] n=12374 err=858  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  1002ms
+[ 1367.3s] n=12375 err=858  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 30.5 dB  64QAM  1002ms
+[ 1368.3s] n=12376 err=858  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  1001ms
+[ 1369.3s] n=12377 err=858  SlaveTx=   4.7 dBm  MasterRx= -49.8 dBm  CNR= 30.5 dB  64QAM  1000ms
+[ 1370.3s] n=12378 err=858  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 28.0 dB  64QAM  1000ms
+[ 1371.3s] n=12379 err=858  SlaveTx=   4.8 dBm  MasterRx= -60.8 dBm  CNR= 16.0 dB  64QAM  1000ms
+[ 1372.6s] n=12380 err=858  SlaveTx=   4.6 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  1316ms
+[ 1373.8s] n=12381 err=858  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  1190ms
+[ 1375.3s] n=12382 err=858  SlaveTx=   4.6 dBm  MasterRx= -50.1 dBm  CNR= 30.0 dB  64QAM  1505ms
+[ 1376.8s] n=12383 err=858  SlaveTx=   4.8 dBm  MasterRx= -50.3 dBm  CNR= 24.0 dB  64QAM  1503ms
+[ 1378.3s] n=12384 err=858  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  1506ms
+[ 1379.3s] n=12385 err=858  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  1010ms
+[ 1380.8s] n=12386 err=858  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  1494ms
+[ 1382.3s] n=12387 err=858  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  1506ms
+[ 1383.3s] n=12388 err=858  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  1003ms
+[ 1384.8s] n=12389 err=858  SlaveTx=   4.7 dBm  MasterRx= -49.7 dBm  CNR= 31.0 dB  64QAM  1503ms
+[ 1386.3s] n=12390 err=858  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  1502ms
+[ 1388.8s] n=12392 err=858  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  1505ms
+[ 1390.3s] n=12393 err=858  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  1503ms
+[ 1391.3s] n=12394 err=858  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  1001ms
+[ 1392.8s] n=12395 err=858  SlaveTx=   4.9 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  1505ms
+[ 1394.3s] n=12396 err=858  SlaveTx=   4.7 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  1502ms
+[ 1395.3s] n=12397 err=858  SlaveTx=   4.6 dBm  MasterRx= -50.0 dBm  CNR= 30.0 dB  64QAM  1000ms
+[ 1396.9s] n=12398 err=858  SlaveTx=   4.8 dBm  MasterRx= -50.3 dBm  CNR= 30.5 dB  64QAM  1505ms
+[ 1398.4s] n=12399 err=858  SlaveTx=   4.7 dBm  MasterRx= -49.7 dBm  CNR= 30.0 dB  64QAM  1506ms
+[ 1400.9s] n=12401 err=858  SlaveTx=   4.7 dBm  MasterRx= -50.3 dBm  CNR= 31.5 dB  64QAM  1508ms
+[ 1402.4s] n=12402 err=858  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  1503ms
+[ 1404.9s] n=12404 err=858  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 30.5 dB  64QAM  1506ms
+[ 1406.4s] n=12405 err=858  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  1504ms
+[ 1407.4s] n=12406 err=858  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  1002ms
+[ 1408.9s] n=12407 err=858  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  1510ms
+[ 1410.4s] n=12408 err=858  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  1495ms
+[ 1411.4s] n=12409 err=858  SlaveTx=   4.7 dBm  MasterRx= -50.0 dBm  CNR= 30.0 dB  64QAM  1002ms
+[ 1412.9s] n=12410 err=858  SlaveTx=   4.6 dBm  MasterRx= -50.0 dBm  CNR= 30.0 dB  64QAM  1501ms
+[ 1414.9s] n=12412 err=858  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  1503ms
+[ 1416.9s] n=12414 err=858  SlaveTx=   4.8 dBm  MasterRx= -49.7 dBm  CNR= 31.0 dB  64QAM  1505ms
+[ 1418.9s] n=12416 err=858  SlaveTx=   4.7 dBm  MasterRx= -50.2 dBm  CNR= 30.5 dB  64QAM  1504ms
+[ 1420.9s] n=12418 err=858  SlaveTx=   4.7 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  1504ms
+[ 1422.5s] n=12420 err=858  SlaveTx=   4.9 dBm  MasterRx= -49.7 dBm  CNR= 30.0 dB  64QAM  1042ms
+[ 1424.5s] n=12422 err=858  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  1000ms
+[ 1425.9s] n=12423 err=858  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 30.5 dB  64QAM  1466ms
+[ 1427.4s] n=12424 err=858  SlaveTx=   4.7 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  1485ms
+  [2026-11-28T18:17:19.563] ⚠️ timed out
+  [2026-11-28T18:17:19.565] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:17:19.665] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:17:19.765] ⚠️ <urlopen error [Errno 111] Connection refused>
+  [2026-11-28T18:17:19.866] ⚠️ <urlopen error [Errno 111] Connection refused>
+[ 1431.0s] n=12430 err=863  SlaveTx=   4.7 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  1172ms
+[ 1432.9s] n=12431 err=863  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  1937ms
+[ 1434.4s] n=12432 err=863  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  1502ms
+[ 1436.0s] n=12433 err=863  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  1578ms
+[ 1438.0s] n=12434 err=863  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  1949ms
+[ 1440.0s] n=12435 err=863  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  1997ms
+  [2026-11-28T18:17:32.103] ⚠️ timed out
+  [2026-11-28T18:17:34.110] ⚠️ timed out
+  [2026-11-28T18:17:36.114] ⚠️ timed out
+[ 1448.0s] n=12439 err=866  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  2004ms
+  [2026-11-28T18:17:40.123] ⚠️ timed out
+  [2026-11-28T18:17:42.129] ⚠️ timed out
+  [2026-11-28T18:17:44.134] ⚠️ timed out
+[ 1456.0s] n=12443 err=869  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  2010ms
+[ 1458.0s] n=12444 err=869  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  2003ms
+  [2026-11-28T18:17:50.151] ⚠️ timed out
+  [2026-11-28T18:17:52.156] ⚠️ timed out
+  [2026-11-28T18:17:54.161] ⚠️ timed out
+[ 1466.0s] n=12448 err=872  SlaveTx=   4.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  2005ms
+  [2026-11-28T18:17:58.170] ⚠️ timed out
+  [2026-11-28T18:18:00.175] ⚠️ timed out
+  [2026-11-28T18:18:02.181] ⚠️ timed out
+[ 1474.0s] n=12452 err=875  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  1939ms
+[ 1475.6s] n=12453 err=875  SlaveTx=   4.7 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  1582ms
+[ 1477.1s] n=12454 err=875  SlaveTx=   4.8 dBm  MasterRx= -50.3 dBm  CNR= 30.5 dB  64QAM  1495ms
+[ 1478.6s] n=12455 err=875  SlaveTx=   4.7 dBm  MasterRx= -50.3 dBm  CNR= 31.0 dB  64QAM  1510ms
+[ 1480.4s] n=12456 err=875  SlaveTx=   4.7 dBm  MasterRx= -49.8 dBm  CNR= 30.5 dB  64QAM  1855ms
+[ 1482.1s] n=12457 err=875  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  1647ms
+[ 1484.0s] n=12458 err=875  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  1919ms
+[ 1485.6s] n=12459 err=875  SlaveTx=   4.8 dBm  MasterRx= -50.3 dBm  CNR= 30.5 dB  64QAM  1588ms
+[ 1487.1s] n=12460 err=875  SlaveTx=   4.6 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  1506ms
+[ 1488.6s] n=12461 err=875  SlaveTx=   4.7 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  1505ms
+[ 1490.5s] n=12462 err=875  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  1923ms
+[ 1492.1s] n=12463 err=875  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 30.5 dB  64QAM  1587ms
+[ 1494.0s] n=12464 err=875  SlaveTx=   4.8 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  1905ms
+[ 1495.6s] n=12465 err=875  SlaveTx=   4.7 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  1604ms
+[ 1497.1s] n=12466 err=875  SlaveTx=   4.8 dBm  MasterRx= -49.7 dBm  CNR= 30.5 dB  64QAM  1503ms
+[ 1498.6s] n=12467 err=875  SlaveTx=   4.8 dBm  MasterRx= -49.8 dBm  CNR= 30.5 dB  64QAM  1502ms
+[ 1500.6s] n=12468 err=875  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  1974ms
+[ 1502.1s] n=12469 err=875  SlaveTx=   4.6 dBm  MasterRx= -49.8 dBm  CNR= 30.5 dB  64QAM  1535ms
+[ 1504.0s] n=12470 err=875  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  1888ms
+[ 1505.6s] n=12471 err=875  SlaveTx=   4.9 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  1619ms
+[ 1507.1s] n=12472 err=875  SlaveTx=   4.8 dBm  MasterRx= -49.7 dBm  CNR= 30.5 dB  64QAM  1504ms
+[ 1508.7s] n=12473 err=875  SlaveTx=   4.6 dBm  MasterRx= -50.1 dBm  CNR= 30.0 dB  64QAM  1535ms
+[ 1510.6s] n=12474 err=875  SlaveTx=   4.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  1973ms
+[ 1512.1s] n=12475 err=875  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  1504ms
+[ 1514.0s] n=12476 err=875  SlaveTx=   4.7 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  1869ms
+[ 1515.7s] n=12477 err=875  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  1638ms
+[ 1517.2s] n=12478 err=875  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  1501ms
+[ 1518.8s] n=12479 err=875  SlaveTx=   4.7 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  1604ms
+[ 1520.7s] n=12480 err=875  SlaveTx=   4.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  1906ms
+[ 1522.2s] n=12481 err=875  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  1502ms
+[ 1524.0s] n=12482 err=875  SlaveTx=   4.8 dBm  MasterRx= -50.2 dBm  CNR= 30.5 dB  64QAM  1850ms
+[ 1525.7s] n=12483 err=875  SlaveTx=   4.8 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  1659ms
+[ 1527.2s] n=12484 err=875  SlaveTx=   4.8 dBm  MasterRx= -49.7 dBm  CNR= 31.0 dB  64QAM  1502ms
+[ 1528.8s] n=12485 err=875  SlaveTx=   4.7 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  1654ms
+[ 1530.7s] n=12486 err=875  SlaveTx=   4.6 dBm  MasterRx= -50.3 dBm  CNR= 30.5 dB  64QAM  1855ms
+[ 1532.2s] n=12487 err=875  SlaveTx=   4.8 dBm  MasterRx= -49.7 dBm  CNR= 31.5 dB  64QAM  1510ms
+[ 1533.7s] n=12488 err=875  SlaveTx=   4.7 dBm  MasterRx= -50.0 dBm  CNR= 30.5 dB  64QAM  1496ms
+[ 1534.9s] n=12489 err=875  SlaveTx=   4.6 dBm  MasterRx= -49.9 dBm  CNR= 30.5 dB  64QAM  1194ms
+  [2026-11-28T18:19:07.038] ⚠️ timed out
+  [2026-11-28T18:19:09.050] ⚠️ timed out
+  [2026-11-28T18:19:11.054] ⚠️ timed out
+  [2026-11-28T18:19:13.059] ⚠️ timed out
+  [2026-11-28T18:19:15.062] ⚠️ timed out
+  [2026-11-28T18:19:17.066] ⚠️ timed out
+  [2026-11-28T18:19:19.069] ⚠️ timed out
+  [2026-11-28T18:19:21.073] ⚠️ timed out
+  [2026-11-28T18:19:23.077] ⚠️ timed out
+  [2026-11-28T18:19:25.080] ⚠️ timed out
+  [2026-11-28T18:19:27.083] ⚠️ timed out
+  [2026-11-28T18:19:29.086] ⚠️ timed out
+  [2026-11-28T18:19:31.089] ⚠️ timed out
+  [2026-11-28T18:19:33.093] ⚠️ timed out
+  [2026-11-28T18:19:35.096] ⚠️ timed out
+  [2026-11-28T18:19:37.099] ⚠️ timed out
+  [2026-11-28T18:19:39.102] ⚠️ timed out
+  [2026-11-28T18:19:41.105] ⚠️ timed out
+  [2026-11-28T18:19:43.109] ⚠️ timed out
+  [2026-11-28T18:19:45.113] ⚠️ timed out
+  [2026-11-28T18:19:47.117] ⚠️ timed out
+  [2026-11-28T18:19:49.120] ⚠️ timed out
+  [2026-11-28T18:19:51.124] ⚠️ timed out
+  [2026-11-28T18:19:53.134] ⚠️ timed out
+  [2026-11-28T18:19:55.138] ⚠️ timed out
+  [2026-11-28T18:19:57.142] ⚠️ timed out
+  [2026-11-28T18:19:59.144] ⚠️ timed out
+  [2026-11-28T18:20:01.148] ⚠️ timed out
+  [2026-11-28T18:20:03.152] ⚠️ timed out
+  [2026-11-28T18:20:05.156] ⚠️ timed out
+  [2026-11-28T18:20:07.160] ⚠️ timed out
+  [2026-11-28T18:20:09.164] ⚠️ timed out
+  [2026-11-28T18:20:11.168] ⚠️ timed out
+  [2026-11-28T18:20:13.173] ⚠️ timed out
+  [2026-11-28T18:20:15.177] ⚠️ timed out
+  [2026-11-28T18:20:17.182] ⚠️ timed out
+  [2026-11-28T18:20:19.186] ⚠️ timed out
+  [2026-11-28T18:20:21.188] ⚠️ timed out
+  [2026-11-28T18:20:23.191] ⚠️ timed out
+  [2026-11-28T18:20:25.194] ⚠️ timed out
+  [2026-11-28T18:20:27.197] ⚠️ timed out
+  [2026-11-28T18:20:29.201] ⚠️ timed out
+  [2026-11-28T18:20:31.204] ⚠️ timed out
+  [2026-11-28T18:20:33.208] ⚠️ timed out
+  [2026-11-28T18:20:35.212] ⚠️ timed out
+  [2026-11-28T18:20:37.216] ⚠️ timed out
+  [2026-11-28T18:20:39.220] ⚠️ timed out
+  [2026-11-28T18:20:41.223] ⚠️ timed out
+  [2026-11-28T18:20:43.226] ⚠️ timed out
+  [2026-11-28T18:20:45.230] ⚠️ timed out
+  [2026-11-28T18:20:47.234] ⚠️ timed out
+  [2026-11-28T18:20:49.238] ⚠️ timed out
+  [2026-11-28T18:20:51.242] ⚠️ timed out
+  [2026-11-28T18:20:53.246] ⚠️ timed out
+  [2026-11-28T18:20:55.249] ⚠️ timed out
+  [2026-11-28T18:20:57.252] ⚠️ timed out
+  [2026-11-28T18:20:59.256] ⚠️ timed out
+  [2026-11-28T18:21:01.260] ⚠️ timed out
+  [2026-11-28T18:21:03.264] ⚠️ timed out
+  [2026-11-28T18:21:05.268] ⚠️ timed out
+  [2026-11-28T18:21:07.272] ⚠️ timed out
+  [2026-11-28T18:21:09.275] ⚠️ timed out
+  [2026-11-28T18:21:11.278] ⚠️ timed out
+  [2026-11-28T18:21:13.281] ⚠️ timed out
+  [2026-11-28T18:21:15.285] ⚠️ timed out
+  [2026-11-28T18:21:17.289] ⚠️ timed out
+  [2026-11-28T18:21:19.293] ⚠️ timed out
+  [2026-11-28T18:21:21.297] ⚠️ timed out
+  [2026-11-28T18:21:23.301] ⚠️ timed out
+  [2026-11-28T18:21:25.305] ⚠️ timed out
+  [2026-11-28T18:21:27.315] ⚠️ timed out
+  [2026-11-28T18:21:29.318] ⚠️ timed out
+  [2026-11-28T18:21:31.321] ⚠️ timed out
+  [2026-11-28T18:21:33.325] ⚠️ timed out
+  [2026-11-28T18:21:35.328] ⚠️ timed out
+  [2026-11-28T18:21:37.332] ⚠️ timed out
+  [2026-11-28T18:21:39.335] ⚠️ timed out
+  [2026-11-28T18:21:41.338] ⚠️ timed out
+  [2026-11-28T18:21:43.341] ⚠️ timed out
+  [2026-11-28T18:21:45.344] ⚠️ timed out
+  [2026-11-28T18:21:47.347] ⚠️ timed out
+  [2026-11-28T18:21:49.350] ⚠️ timed out
+  [2026-11-28T18:21:51.355] ⚠️ timed out
+  [2026-11-28T18:21:53.358] ⚠️ timed out
+  [2026-11-28T18:21:55.362] ⚠️ timed out
+  [2026-11-28T18:21:57.366] ⚠️ timed out
+  [2026-11-28T18:21:59.370] ⚠️ timed out
+[ 1710.4s] n=12577 err=962  SlaveTx=   4.9 dBm  MasterRx= -49.8 dBm  CNR= 30.0 dB  64QAM  1133ms
+  [2026-11-28T18:22:02.508] ⚠️ timed out
+[ 1712.4s] n=12579 err=963  SlaveTx=   4.7 dBm  MasterRx= -50.1 dBm  CNR= 30.5 dB  64QAM  47ms
+[ 1714.4s] n=12580 err=963  SlaveTx=   2.1 dBm  MasterRx= -50.0 dBm  CNR= 26.0 dB  64QAM  1965ms
+  [2026-11-28T18:22:06.577] ⚠️ timed out
+[ 1716.5s] n=12582 err=964  SlaveTx=   1.3 dBm  MasterRx= -50.3 dBm  CNR= 30.0 dB  64QAM  48ms
+[ 1718.5s] n=12583 err=964  SlaveTx=   1.7 dBm  MasterRx= -49.6 dBm  CNR= 30.0 dB  64QAM  1966ms
+  [2026-11-28T18:22:10.647] ⚠️ timed out
+[ 1720.6s] n=12585 err=965  SlaveTx=   1.9 dBm  MasterRx= -49.8 dBm  CNR= 30.5 dB  64QAM  48ms
+[ 1722.6s] n=12586 err=965  SlaveTx=   1.7 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  1968ms
+  [2026-11-28T18:22:14.720] ⚠️ timed out
+[ 1724.6s] n=12588 err=966  SlaveTx=   1.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  31ms
+[ 1726.6s] n=12589 err=966  SlaveTx=   1.7 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  1934ms
+  [2026-11-28T18:22:18.760] ⚠️ timed out
+[ 1728.7s] n=12591 err=967  SlaveTx=   1.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  38ms
+  [2026-11-28T18:22:20.864] ⚠️ timed out
+[ 1731.7s] n=12593 err=968  SlaveTx=   1.8 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  938ms
+[ 1732.8s] n=12594 err=968  SlaveTx=   1.8 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  1094ms
+  [2026-11-28T18:22:24.901] ⚠️ timed out
+[ 1735.8s] n=12596 err=969  SlaveTx=   1.8 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  999ms
+[ 1736.8s] n=12597 err=969  SlaveTx=   1.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  1067ms
+  [2026-11-28T18:22:28.971] ⚠️ timed out
+  [2026-11-28T18:22:30.984] ⚠️ timed out
+  [2026-11-28T18:22:32.990] ⚠️ timed out
+[ 1742.9s] n=12601 err=972  SlaveTx=   1.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  58ms
+[ 1744.9s] n=12602 err=972  SlaveTx=   1.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  1973ms
+  [2026-11-28T18:22:37.069] ⚠️ timed out
+[ 1747.0s] n=12604 err=973  SlaveTx=   1.8 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  50ms
+[ 1749.0s] n=12605 err=973  SlaveTx=   1.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  1971ms
+  [2026-11-28T18:22:41.146] ⚠️ timed out
+[ 1751.0s] n=12607 err=974  SlaveTx=   1.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  32ms
+[ 1753.0s] n=12608 err=974  SlaveTx=   1.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  1935ms
+  [2026-11-28T18:22:45.185] ⚠️ timed out
+[ 1755.1s] n=12610 err=975  SlaveTx=   1.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  48ms
+[ 1757.1s] n=12611 err=975  SlaveTx=   1.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  1966ms
+  [2026-11-28T18:22:49.255] ⚠️ timed out
+[ 1759.2s] n=12613 err=976  SlaveTx=   1.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  47ms
+[ 1761.2s] n=12614 err=976  SlaveTx=   1.8 dBm  MasterRx= -50.2 dBm  CNR= 31.5 dB  64QAM  1964ms
+  [2026-11-28T18:22:53.324] ⚠️ timed out
+[ 1763.2s] n=12616 err=977  SlaveTx=   1.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  47ms
+[ 1765.2s] n=12617 err=977  SlaveTx=   1.9 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  1965ms
+  [2026-11-28T18:22:57.394] ⚠️ timed out
+[ 1767.3s] n=12619 err=978  SlaveTx=   1.8 dBm  MasterRx= -50.2 dBm  CNR= 31.5 dB  64QAM  47ms
+[ 1769.3s] n=12620 err=978  SlaveTx=   1.8 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  1990ms
+[ 1770.4s] n=12622 err=978  SlaveTx=   1.8 dBm  MasterRx= -50.2 dBm  CNR= 31.5 dB  64QAM  564ms
+[ 1771.4s] n=12624 err=978  SlaveTx=   1.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  29ms
+[ 1773.4s] n=12626 err=978  SlaveTx=   1.9 dBm  MasterRx= -49.7 dBm  CNR= 31.0 dB  64QAM  1000ms
+[ 1775.4s] n=12629 err=978  SlaveTx=   1.9 dBm  MasterRx= -49.8 dBm  CNR= 31.5 dB  64QAM  999ms
+[ 1776.4s] n=12631 err=978  SlaveTx=   1.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  835ms
+[ 1777.6s] n=12633 err=978  SlaveTx=   1.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  189ms
+[ 1779.4s] n=12635 err=978  SlaveTx=   1.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  1004ms
+[ 1781.4s] n=12638 err=978  SlaveTx=   1.9 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  1001ms
+[ 1783.4s] n=12641 err=978  SlaveTx=   1.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  1000ms
+[ 1785.4s] n=12644 err=978  SlaveTx=   1.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  1000ms
+[ 1786.4s] n=12646 err=978  SlaveTx=   1.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  668ms
+[ 1787.8s] n=12648 err=978  SlaveTx=   1.8 dBm  MasterRx= -49.9 dBm  CNR= 31.5 dB  64QAM  380ms
+[ 1789.4s] n=12650 err=978  SlaveTx=   1.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  1000ms
+[ 1790.4s] n=12652 err=978  SlaveTx=   1.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  580ms
+[ 1791.8s] n=12654 err=978  SlaveTx=   1.8 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  460ms
+[ 1793.4s] n=12656 err=978  SlaveTx=   1.9 dBm  MasterRx= -49.8 dBm  CNR= 31.0 dB  64QAM  1000ms
+[ 1794.4s] n=12658 err=978  SlaveTx=   1.9 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  498ms
+[ 1795.4s] n=12659 err=978  SlaveTx=   1.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  1006ms
+[ 1797.4s] n=12662 err=978  SlaveTx=   1.9 dBm  MasterRx= -50.2 dBm  CNR= 31.0 dB  64QAM  1078ms
+[ 1798.5s] n=12664 err=978  SlaveTx=   2.0 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  533ms
+[ 1800.0s] n=12666 err=978  SlaveTx=   1.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  514ms
+[ 1801.4s] n=12668 err=978  SlaveTx=   1.8 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  1000ms
+[ 1803.4s] n=12671 err=978  SlaveTx=   1.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  1000ms
+[ 1804.4s] n=12673 err=978  SlaveTx=   1.9 dBm  MasterRx= -50.1 dBm  CNR= 31.0 dB  64QAM  454ms
+[ 1805.5s] n=12674 err=978  SlaveTx=   1.9 dBm  MasterRx= -49.9 dBm  CNR= 31.0 dB  64QAM  1008ms
+[ 1807.4s] n=12677 err=978  SlaveTx=   1.9 dBm  MasterRx= -50.1 dBm  CNR= 31.5 dB  64QAM  1000ms
+[ 1809.4s] n=12680 err=978  SlaveTx=   1.9 dBm  MasterRx= -50.0 dBm  CNR= 31.5 dB  64QAM  1000ms
+[ 1811.4s] n=12683 err=978  SlaveTx=   1.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  1000ms
+[ 1813.4s] n=12686 err=978  SlaveTx=   1.9 dBm  MasterRx= -50.0 dBm  CNR= 31.0 dB  64QAM  1000ms
+  [2026-11-28T18:23:45.595] ⚠️ timed out
+  [2026-11-28T18:23:47.473] ⚠️ <urlopen error [Errno 113] No route to host>
+  [2026-11-28T18:23:49.476] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:23:51.478] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:23:53.481] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:23:55.483] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:23:57.486] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:23:59.488] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:24:01.491] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:24:03.492] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:24:05.494] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:24:07.496] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:24:09.498] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:24:11.500] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:24:13.502] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:24:15.504] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:24:17.506] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:24:19.508] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:24:21.510] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:24:23.512] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:24:25.515] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:24:27.516] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:24:29.519] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:24:31.521] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:24:33.524] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:24:35.526] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:24:37.528] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:24:39.530] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:24:41.532] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:24:43.534] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:24:45.536] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:24:47.538] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:24:49.540] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:24:51.542] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:24:53.545] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:24:55.547] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:24:57.549] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:24:59.551] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:25:01.553] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:25:03.556] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:25:05.557] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:25:07.559] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:25:09.562] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:25:11.563] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:25:13.566] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:25:15.568] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:25:17.571] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:25:19.573] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:25:21.576] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:25:23.578] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:25:25.580] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:25:27.583] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:25:29.584] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:25:31.586] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:25:33.589] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:25:35.591] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:25:37.593] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:25:39.596] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:25:41.598] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:25:43.600] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:25:45.602] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:25:47.605] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:25:49.606] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:25:51.608] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:25:53.611] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:25:55.613] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:25:57.615] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:25:59.617] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:26:01.619] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:26:03.621] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:26:05.623] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:26:07.625] ⚠️ <urlopen error timed out>
+  [2026-11-28T18:26:09.626] ⚠️ <urlopen error timed out>
+
+停了。共 12759 行（其中 1051 行有缺失/出错）-> /home/usrpb210/sdr_workspace/RealtimeISAC/isac_logs/ntg_20261128_175330.csv
+画图：python3 plot_power.py /home/usrpb210/sdr_workspace/RealtimeISAC/isac_logs/ntg_20261128_175330.csv

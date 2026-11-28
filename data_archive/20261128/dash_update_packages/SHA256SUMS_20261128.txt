@@ -1,0 +1,4 @@
+664f627acb60429ef24811feb63d11a4e04f83dede19423a6302fe35cf15d12d  dash-js/adaptationlogic.js
+71c5577692943ff707bac29c27e398e8feed9fdae919d4d9e659e909607b2799  dash-js/bandwidth.js
+ed8ee1a1a137e75ff6924f9715f5f620431785c4bfcdae9b8f4c7ccd8ccd8203  dash-js/DASHttp.js
+d393603a459ea6c7440d24fe1b04d6e14cced6c6fbea4130378cffa32ff4d2fc  dash-js/isac.js

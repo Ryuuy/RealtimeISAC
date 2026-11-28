@@ -1,0 +1,73 @@
+{
+ "stamp": "20261128_192627",
+ "gain": 0.0,
+ "sec": 10.0,
+ "overall": "⚠️ ",
+ "clipping": {
+  "verdict": "✅",
+  "rows": [
+   {
+    "ch": 0,
+    "max": 2571,
+    "pct": 7.8460693359375,
+    "peak_dbfs": -22.106957166337146,
+    "headroom_db": 22.106957166337146,
+    "n90": 0,
+    "n_fullscale": 0
+   },
+   {
+    "ch": 1,
+    "max": 112,
+    "pct": 0.341796875,
+    "peak_dbfs": -49.32463824579073,
+    "headroom_db": 49.32463824579073,
+    "n90": 0,
+    "n_fullscale": 0
+   }
+  ],
+  "advice": "",
+  "ch1_note": "ch1 峰值不到 0.5% 满量程，接近量化底，相关会被噪声主导"
+ },
+ "ntg": {
+  "verdict": "✅",
+  "values": {
+   "tx_up": 4.9,
+   "tx_down": 5.0,
+   "rx_up": -49.8,
+   "rx_down": -52.0,
+   "cnr_up": 28.0,
+   "cnr_down": 26.5,
+   "mod_up": "64QAM",
+   "mod_down": "64QAM",
+   "query_ms": 29
+  },
+  "msg": ""
+ },
+ "tdd": {
+  "verdict": "⚠️ ",
+  "values": {
+   "lock_frac": 1.0,
+   "contrast": 0.997723636275307,
+   "duty": 0.705,
+   "phase_us": 717.0,
+   "win_us": 685.0,
+   "on_us": 709.0,
+   "n_runs": 1,
+   "on_dbfs": -34.60480337689263,
+   "off_dbfs": -63.78683477316949,
+   "on_off_db": 29.182031396276855,
+   "margin_start_us": 14.0,
+   "margin_end_us": 10.0,
+   "drift_us_per_s": 3.8,
+   "ch1_on_off_db": 2.1473530311108786,
+   "frames_gone_frac": 0.0
+  },
+  "notes": [
+   "ch0 ON/OFF 只差 29 dB（正常 ≥ 30 dB）",
+   "ch1 的 ON/OFF 只差 2.1 dB（<6 dB：ch1 基本没收到突发，相关会是噪声）"
+  ]
+ },
+ "noise_floor_per_bin": 0.004184831865131855,
+ "uhd": "overflow=0 late=0 timeout=0 other=0",
+ "dropped": 0
+}

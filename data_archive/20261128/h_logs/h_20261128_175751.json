@@ -1,0 +1,20 @@
+{
+ "fs_out": 1000.0,
+ "step_sec": 0.02,
+ "n_frames_per_step": 20,
+ "window_sec": 0.2,
+ "sample_rate": 10000000.0,
+ "center_freq": 1890000000.0,
+ "gain": 0.0,
+ "serial": "32392D3",
+ "t_start": 1795856271.6553586,
+ "t_start_str": "2026-11-28 17:57:51",
+ "sync_locked": false,
+ "sync_phase": 0,
+ "sync_n_integrate": 10000,
+ "dry_run": false,
+ "uhd_errors": "overflow=30 late=0 timeout=0 other=0",
+ "n_steps": 84520,
+ "n_samples": 1690400,
+ "complete": true
+}

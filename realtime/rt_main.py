@@ -424,10 +424,16 @@ def main() -> int:
                         "关掉实测会制造虚警，只用于对比实验）")
     p.add_argument("--legacy-judge", action="store_true",
                    help="退回旧判据 Energy+CFAR（默认是 DC 脊宽，与 debug/full_analysis.py 一致）")
-    p.add_argument("--ridge-thresh-hz", type=float, default=90.0,
-                   help="DC 脊宽 >= 这个值判命中（默认 90，20260930 标定）")
-    p.add_argument("--ridge-thresh-db", type=float, default=6.0,
-                   help="脊线 bin 须高出全谱中位数这么多 dB（默认 6）")
+    # 20261128：默认 90 Hz / 6 dB / ±100 Hz / 退出 4 步 → 50 Hz / 4 dB / ±150 Hz / 15 步（提前量对 ping 中位 0.32 → 1.00 s，
+    # 见 experiments/20261128_ridge_tuning/README.md）。退回旧值：--ridge-thresh-hz 90 --ridge-thresh-db 6 --ridge-search-hz 100 --ridge-acc-hold 4
+    p.add_argument("--ridge-thresh-hz", type=float, default=50.0,
+                   help="DC 脊宽 >= 这个值判命中（默认 50，20261128 调；旧值 90 是 20260930 标定）")
+    p.add_argument("--ridge-thresh-db", type=float, default=4.0,
+                   help="脊线 bin 须高出全谱中位数这么多 dB（默认 4；旧值 6）")
+    p.add_argument("--ridge-search-hz", type=float, default=150.0,
+                   help="脊宽从 0 Hz 往两侧最多扩到这里（默认 150；旧值 100）")
+    p.add_argument("--ridge-acc-hold", type=int, default=15,
+                   help="accum 判决：证据连续这么多步低于退出门限才退出（默认 15 ≈ 0.3 s；旧值 4）")
     p.add_argument("--debounce", type=str, default=None, metavar="N,ENTER,EXIT",
                    help="脊宽判据的 M-of-N 去抖，格式 N,ENTER,EXIT。默认 20,10,3：最近 20 步里 "
                         ">=10 步命中进入有人，<3 步才退出。更快的例子：12,6,2")
@@ -445,7 +451,9 @@ def main() -> int:
                    use_energy=not a.no_energy,
                    use_ridge=not a.legacy_judge,
                    ridge_thresh_hz=a.ridge_thresh_hz,
-                   ridge_thresh_db=a.ridge_thresh_db)
+                   ridge_thresh_db=a.ridge_thresh_db,
+                   ridge_search_hz=a.ridge_search_hz,
+                   ridge_acc_hold=a.ridge_acc_hold)
     if a.verdict:
         cfg.ridge_verdict = a.verdict
     if a.debounce:
