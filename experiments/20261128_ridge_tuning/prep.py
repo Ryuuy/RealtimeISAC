@@ -1,8 +1,10 @@
 # 离线重算 R6+R7 的多普勒谱，按多组 (thresh_db, search_hz) 预先算出每帧脊宽，存 npz
-import sys, time, numpy as np
-sys.path.insert(0, '/home/usrpb210/sdr_workspace/RealtimeISAC/debug'); from load_h import load_h
+import os, sys, time, numpy as np
+HERE=os.path.dirname(os.path.abspath(__file__)); ROOT=os.path.abspath(os.path.join(HERE,'..','..'))
+ARC=os.path.join(ROOT,'data_archive','20261128')   # 仓库里的归档（实验室和家里都能用）
+sys.path.insert(0, os.path.join(ROOT,'debug')); from load_h import load_h
 P=lambda s: time.mktime(time.strptime('2026-11-28 '+s,'%Y-%m-%d %H:%M:%S'))
-d=load_h('/home/usrpb210/sdr_workspace/RealtimeISAC/h_logs/h_20261128_193433')
+d=load_h(os.path.join(ARC,'h_logs','h_20261128_193433'))
 t=d['t']; h=d['h']; ok=d['ok']
 A,B=P('19:34:40'),P('20:34:30'); i0,i1=np.searchsorted(t,A),np.searchsorted(t,B)
 h=h[i0:i1].astype(np.complex64); t=t[i0:i1]; ok=ok[i0:i1]
@@ -22,5 +24,5 @@ for k0 in range(0,len(starts),20000):
             K=int(np.floor(s/bin_hz+1e-9))
             r=np.cumprod(ab[:,c+1:c+1+K],axis=1).sum(1); l=np.cumprod(ab[:,c-K:c][:,::-1],axis=1).sum(1)
             out[f'r_{db}_{s}'][k0:k0+len(st)]=(r+l)*bin_hz
-np.savez('/home/usrpb210/sdr_workspace/RealtimeISAC/experiments/20261128_ridge_tuning/ridges.npz', tf=tf, okf=okf, **out)
+np.savez(os.path.join(HERE,'ridges.npz'), tf=tf, okf=okf, **out)
 print('frames', len(starts), 'from', time.strftime('%H:%M:%S',time.localtime(tf[0])), 'to', time.strftime('%H:%M:%S',time.localtime(tf[-1])))

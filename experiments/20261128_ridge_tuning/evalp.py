@@ -1,7 +1,8 @@
-import csv, time, numpy as np, itertools, sys
+import csv, os, time, numpy as np, itertools, sys
+HERE=os.path.dirname(os.path.abspath(__file__)); ROOT=os.path.abspath(os.path.join(HERE,'..','..'))
 P=lambda s: time.mktime(time.strptime('2026-11-28 '+s,'%Y-%m-%d %H:%M:%S'))
-L='/home/usrpb210/sdr_workspace/RealtimeISAC/isac_logs/'
-R=np.load('/home/usrpb210/sdr_workspace/RealtimeISAC/experiments/20261128_ridge_tuning/ridges.npz'); tf=R['tf']
+L=os.path.join(ROOT,'data_archive','20261128','sessions_raw')+'/'   # bridge 会话 / NTG / 六状态 / ping（归档里叫 sessions_raw）
+R=np.load(os.path.join(HERE,'ridges.npz')); tf=R['tf']   # ridges.npz 先跑 prep.py 生成
 # 真值
 n=list(csv.DictReader(open(L+'ntg_20261128_193435.csv'))); nout=[]; cur=None
 for r in n:
@@ -66,7 +67,7 @@ if __name__=='__main__':
     for db,s,thr in itertools.product([3,4,5,6],[100,150,200],[40,50,60,70,80,90,110,130]):
         if thr>=2*s: continue
         lp,ln,duty,epm,_=metrics(accum(R[f'r_{db}_{s}'],thr)); res.append(((db,s,thr),lp,ln,duty,epm))
-    np.save('/home/usrpb210/sdr_workspace/RealtimeISAC/experiments/20261128_ridge_tuning/res1.npy', np.array([(k[0],k[1],k[2],np.nanmedian(lp),np.mean(lp[~np.isnan(lp)]>=1),np.sum(np.isnan(lp)|(lp<0)),np.nanmedian(ln),duty,epm) for k,lp,ln,duty,epm in res]))
+    np.save(os.path.join(HERE,'res1.npy'), np.array([(k[0],k[1],k[2],np.nanmedian(lp),np.mean(lp[~np.isnan(lp)]>=1),np.sum(np.isnan(lp)|(lp<0)),np.nanmedian(ln),duty,epm) for k,lp,ln,duty,epm in res]))
     print('\n按"报警占时"分档，每档里对 ping 提前量中位最大的参数：')
     for lo,hi in [(0,5),(5,10),(10,15),(15,20),(20,30),(30,50),(50,101)]:
         cand=[x for x in res if lo<=x[3]*100<hi and np.sum(np.isnan(x[1])|(x[1]<0))<=3]
